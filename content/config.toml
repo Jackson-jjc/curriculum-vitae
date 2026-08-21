@@ -1,12 +1,12 @@
 [site]
 title = "Jiajun Chen"
-description = "Personal academic website of Jiajun Chen, PhD student in Computer Science at the University of Southampton."
+description = "Personal academic website of Jiajun Chen, a postgraduate researcher at the University of Southampton."
 favicon = "/favicon.svg"
 last_updated = "August 21, 2026"
 
 [author]
 name = "Jiajun Chen"
-title = "PhD Student in Computer Science"
+title = "Postgraduate Researcher"
 institution = "University of Southampton"
 avatar = "/jiajun-chen.jpg"
 
