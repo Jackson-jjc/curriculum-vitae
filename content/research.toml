@@ -1,6 +1,23 @@
 type = "card"
 title = "Research & Projects"
-description = "Selected interdisciplinary projects spanning responsible AI, digital education, sustainable supply chains, and cultural heritage."
+description = "Selected interdisciplinary projects spanning physical AI, responsible AI, digital education, sustainable supply chains, and cultural heritage."
+
+[[items]]
+title = "Physical AI Hackathon"
+subtitle = "Best Creative Award"
+date = "2026"
+content = "Developed a new AI architecture that translates human or animal movement into physically executable actions across different robotic platforms. As a creative demonstration, we applied the system to traditional tie-dyeing and enabled a robotic arm to perform both clamp-resist dyeing and block-printing operations."
+tags = ["Physical AI", "Robotics", "Motion Transfer", "Traditional Craft", "Tie-Dyeing"]
+images = [
+  "/projects/physical-ai-robot.jpg",
+  "/projects/physical-ai-presentation.jpg",
+  "/projects/physical-ai-award.jpg"
+]
+image_alts = [
+  "Robotic arm demonstrating a textile operation at the Physical AI Hackathon",
+  "Presenting the robotic tie-dyeing workflow at the Physical AI Hackathon",
+  "Physical AI Hackathon award presentation"
+]
 
 [[items]]
 title = "Youth Options AI Strategy Project"

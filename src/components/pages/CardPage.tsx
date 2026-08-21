@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 import ReactMarkdown from 'react-markdown';
 import { CardPageConfig } from '@/types/page';
 
@@ -30,6 +31,8 @@ const markdownComponents = {
 };
 
 export default function CardPage({ config, embedded = false }: { config: CardPageConfig; embedded?: boolean }) {
+    const assetBasePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
     return (
         <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -72,6 +75,29 @@ export default function CardPage({ config, embedded = false }: { config: CardPag
                                 <ReactMarkdown components={markdownComponents}>
                                     {item.content}
                                 </ReactMarkdown>
+                            </div>
+                        )}
+                        {item.images && item.images.length > 0 && (
+                            <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                                {item.images.map((src, imageIndex) => {
+                                    const imageSrc = src.startsWith('/') ? `${assetBasePath}${src}` : src;
+                                    const alt = item.image_alts?.[imageIndex] || `${item.title} project image ${imageIndex + 1}`;
+
+                                    return (
+                                        <figure
+                                            key={src}
+                                            className="group relative aspect-[4/3] overflow-hidden rounded-lg border border-neutral-200 bg-neutral-100 dark:border-neutral-800 dark:bg-neutral-800"
+                                        >
+                                            <Image
+                                                src={imageSrc}
+                                                alt={alt}
+                                                fill
+                                                sizes="(max-width: 640px) 100vw, 30vw"
+                                                className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                                            />
+                                        </figure>
+                                    );
+                                })}
                             </div>
                         )}
                         {item.tags && (

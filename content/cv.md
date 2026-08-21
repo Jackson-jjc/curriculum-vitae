@@ -20,9 +20,9 @@
 2. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "SC-TAS: Stability-Constrained Task-Adaptive Saliency for Artifact-Aware Attention Transfer in JPEG-Compressed Images." *The Visual Computer*. Accepted; JCR Q2; CGI 2026.
 3. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "A Provenance-First Framework for Evidence-Linked FAIR Data and Visual Analytics of Chaoshan Drawnwork Heritage." *Journal on Computing and Cultural Heritage*. Accepted; AHCI and JCR Q3.
 4. **Jiajun Chen**, Ya Zhang, and Zhaoyang Chen. "分形技术在潮汕抽纱纹样生成设计中的应用研究（英文）." *印刷与数字媒体技术研究* 2025(05), 179-194. Peking University Core Journal. [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2025.05.017)
-5. Shiyan Luo, **Jiajun Chen**, Yuantong Luo, and Ya Zhang. "峰终定律驱动的粤绣APP情感增强交互设计研究." *印刷与数字媒体技术研究* 2025(S2), 87-95. Peking University Core Journal. [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2025.S2.012)
+5. **Jiajun Chen**, Xi Zhang, and Jiaen Lai. "TANGO：融合ResNeSt、CLIP 与 LLM的英国斯皮塔菲尔德丝绸的多模态分类与语义生成研究." *印刷与数字媒体技术研究*, 2026. Peking University Core Journal; publication details forthcoming.
 6. Hongxin Li, **Jiajun Chen**, Ya Zhang, and Qiang Xiong. "基于K-means聚类与HSV模型的佛山木版年画颜色计算与数字化再现研究（英文）." *印刷与数字媒体技术研究* 2026(02), 31-44. Peking University Core Journal. [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2026.02.004)
-7. **Jiajun Chen**, Shiyan Luo, Ning Wu, Zhaoyang Chen, Hongfei Yang, and Ya Zhang. "A CiteSpace-Based Comparative Analysis of China and International Embroidery Research Hotspots and Frontiers (2010-2022)." *Reviews of Adhesion and Adhesives* 11(2), 57-96, 2023. EI/ESCI indexed; impact factor 3.5 as recorded in the CV. [DOI](https://doi.org/10.47750/raa/11.2.04)
+7. **Jiajun Chen**, Shiyan Luo, Ning Wu, Zhaoyang Chen, Hongfei Yang, and Ya Zhang. "A CiteSpace-Based Comparative Analysis of China and International Embroidery Research Hotspots and Frontiers (2010-2022)." *Reviews of Adhesion and Adhesives* 11(2), 57-96, 2023. EI/ESCI indexed. [DOI](https://doi.org/10.47750/raa/11.2.04)
 8. **Jiajun Chen** and Ya Zhang. "A Study of the Fractal Design of Decorative Patterns in Chaoshan Drawnwork: An Illustration of the Julia Set." *Proceedings of the 16th International Symposium on Visual Information Communication and Interaction (VINCI)*, 1-9, 2023. ACM proceedings; EI indexed. [DOI](https://doi.org/10.1145/3615522.3615558)
 
 ## Research Experience
