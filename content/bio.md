@@ -1,5 +1,5 @@
-I am a PhD student at the School of Science, University of Example, advised by [Prof. Advisor One](https://example.com) and [Dr. Advisor Two](https://example.com).
+I am a PhD student in Computer Science at the University of Southampton. My research sits at the intersection of human-computer interaction, visual analytics, responsible AI, and digital cultural heritage. I am interested in turning evidence, cultural knowledge, and emerging technologies into systems and strategies that people can trust and use.
 
-Prior to this, I obtained a BSc degree with First Class Honours in Natural Science from the University of Example.
+Before beginning my PhD, I completed a Master of Art and Design in Visual Communication Design at Zhongkai University of Agriculture and Engineering, including a fully funded period at Edinburgh Napier University's School of Arts and Creative Industries. I also hold a Bachelor of Engineering in Information Technology from Guilin University of Electronic Technology.
 
-My current research focuses on investigating the mathematical principles of natural philosophy.
+My recent work ranges from trustworthy public 3D fabrication and mechanism-driven AI diagnostics to FAIR cultural-heritage data and computational approaches to traditional pattern design.

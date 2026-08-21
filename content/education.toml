@@ -1,0 +1,31 @@
+type = "card"
+title = "Education"
+description = "An interdisciplinary path connecting computer science, design, and information technology."
+
+[[items]]
+title = "PhD in Computer Science"
+subtitle = "University of Southampton"
+date = "2024-2027"
+content = "Doctoral study in computer science."
+tags = ["Computer Science"]
+
+[[items]]
+title = "Master of Art and Design"
+subtitle = "Zhongkai University of Agriculture and Engineering"
+date = "2021-2024"
+content = "Visual Communication Design. Recipient of the National Scholarship."
+tags = ["Visual Communication Design", "National Scholarship"]
+
+[[items]]
+title = "School of Arts and Creative Industries"
+subtitle = "Edinburgh Napier University"
+date = "Sep 2023-Jan 2024"
+content = "Study period supported by a full scholarship from Edinburgh Napier University."
+tags = ["Full Scholarship"]
+
+[[items]]
+title = "Bachelor of Engineering"
+subtitle = "Guilin University of Electronic Technology"
+date = "2016-2020"
+content = "Information Technology."
+tags = ["Information Technology"]

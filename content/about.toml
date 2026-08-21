@@ -3,9 +3,11 @@ title = "About"
 
 [profile]
 research_interests = [
-  "Computational Physics",
-  "Mathematical Principles",
-  "Proof of Theorems"
+  "Human-Computer Interaction",
+  "Responsible AI",
+  "Visual Analytics & FAIR Data",
+  "Digital Cultural Heritage",
+  "Computational Design"
 ]
 
 [[sections]]
@@ -19,11 +21,10 @@ id = "featured_publications"
 type = "publications"
 title = "Selected Publications"
 filter = "selected"
-limit = 5
+limit = 4
 
 [[sections]]
 id = "news"
 type = "list"
-title = "News"
+title = "Recent Highlights"
 source = "news.toml"
-

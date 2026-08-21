@@ -1,0 +1,31 @@
+type = "card"
+title = "Research & Projects"
+description = "Selected interdisciplinary projects spanning responsible AI, digital education, sustainable supply chains, and cultural heritage."
+
+[[items]]
+title = "Youth Options AI Strategy Project"
+subtitle = "Data analysis and responsible-AI strategy"
+date = "Feb-Mar 2026"
+content = "Conducted data analysis and an organisational needs assessment to explore responsible AI adoption in youth services. Identified opportunities and challenges across service delivery, engagement, and internal operations, and contributed practical recommendations for AI-enabled service innovation."
+tags = ["Responsible AI", "Data Analysis", "Strategy"]
+
+[[items]]
+title = "IBM SkillsBuild Innovation Challenge"
+subtitle = "Silver Award"
+date = "Mar-Apr 2025"
+content = "Conducted a user-centred SWOT analysis of IBM SkillsBuild, evaluating its course system, user experience, and potential for student engagement. Proposed a business innovation strategy and five-year roadmap for expanding online education in AI, programming, and future digital skills."
+tags = ["User Research", "Digital Education", "Strategy"]
+
+[[items]]
+title = "Sustainable Fashion and Fairtrade Supply Chain Research"
+subtitle = "Core team member"
+date = "Feb-Mar 2025"
+content = "Conducted market research, competitor benchmarking, product analysis, and supplier evaluation for SUstainable and Fairtrade. Proposed a scientific Fairtrade clothing supply-chain rating system based on Russell Group universities in the UK. The final research report and presentation received strong recognition from the university and apparel suppliers."
+tags = ["Sustainability", "Market Research", "Supply Chains"]
+
+[[items]]
+title = "Cultural Ecology of Embroidery and Drawnwork in Chaoshan"
+subtitle = "Project leader - Guangdong Science and Technology Innovation Strategy Special Funds (pdjh2023b0268)"
+date = "2023-2025"
+content = "Investigated how craft, folklore, environment, and social-cultural systems shape Chaoshan embroidery and drawnwork. The project combined cultural-ecology research with computer science and graphics to explore sustainable futures for traditional craft."
+tags = ["Project Leadership", "Digital Heritage", "Computational Design"]

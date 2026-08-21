@@ -1,27 +1,68 @@
 type = "card"
-title = "Awards"
-description = "Honors and awards I have received."
+title = "Awards & Honours"
+description = "Recognition across research, design, robotics, innovation, and academic service."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
+title = "Best Creative Team"
+subtitle = "Physical AI Hackathon"
+date = "2026"
+
+[[items]]
+title = "Bronze Award"
+subtitle = "China Star Design Award"
 date = "2025"
-content = "Description of the award."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2024"
-content = "Description of the award."
-
-[[items]]
-title = "Example Award"
-subtitle = "Organization"
+title = "First Prize"
+subtitle = "RoboCom Robotics Developer Competition (CAIA)"
 date = "2023"
-content = "Description of the award."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
+title = "National Scholarship"
+subtitle = "Zhongkai University of Agriculture and Engineering"
+date = "2023"
+
+[[items]]
+title = "Best Art Paper"
+subtitle = "VINCI 2023"
+date = "2023"
+
+[[items]]
+title = "Guangdong Province Special Prize"
+subtitle = "Challenge Cup"
+date = "2023"
+
+[[items]]
+title = "First Prize - Yongchuang Cup"
+subtitle = "National University Creative Design Works Exhibition"
+date = "2023"
+
+[[items]]
+title = "Silver Award"
+subtitle = "Hong Kong Contemporary Student Design"
+date = "2023"
+
+[[items]]
+title = "First Prize and Second Prize for Excellent Papers"
+subtitle = "Ninth Oriental Design Forum"
+date = "2023"
+
+[[items]]
+title = "Second Prize"
+subtitle = "RoboCom Robotics Developer Competition"
 date = "2022"
-content = "Description of the award."
+
+[[items]]
+title = "Third Prize"
+subtitle = "Student Computer Design Competition at Guangdong University"
+date = "2022"
+
+[[items]]
+title = "Outstanding Graduate Student Officer"
+subtitle = "Zhongkai University of Agriculture and Engineering"
+date = "2022"
+
+[[items]]
+title = "First-Class Scholarship for Graduate Students"
+subtitle = "Zhongkai University of Agriculture and Engineering"
+date = "2021-2023"
