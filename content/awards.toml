@@ -3,6 +3,24 @@ title = "Awards & Honours"
 description = "Recognition across research, design, robotics, innovation, and academic service."
 
 [[items]]
+title = "Top 30 Finalists Award"
+subtitle = "Google AI Vibe-a-thon · MeYou"
+date = "August 2026"
+content = "Recognised as one of the Top 30 finalists at the 2026 Google AI Vibe-a-thon in Shanghai. MeYou is an AI-assisted cross-border aesthetic information guide designed to clarify product terminology, extract evidence from packaging, and compare regulatory information across markets."
+tags = ["AI Product Design", "Information Verification", "Cross-Border Aesthetics"]
+images = [
+  "/awards/google-ai-vibe-a-thon-meyou-overview.png",
+  "/awards/google-ai-vibe-a-thon-meyou-verification.png",
+  "/awards/google-ai-vibe-a-thon-meyou-comparison.png"
+]
+image_alts = [
+  "MeYou brand identity and cross-border aesthetic information concept",
+  "MeYou package photography and evidence extraction workflow",
+  "MeYou comparison of aesthetic product information across mainland China, Hong Kong, and South Korea"
+]
+image_aspect = "portrait"
+
+[[items]]
 title = "Best Creative Award"
 subtitle = "Physical AI Hackathon"
 date = "2026"

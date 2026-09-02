@@ -24,6 +24,7 @@ export interface CardItem {
     image?: string;
     images?: string[];
     image_alts?: string[];
+    image_aspect?: 'landscape' | 'portrait';
 }
 
 export interface CardPageConfig extends BasePageConfig {

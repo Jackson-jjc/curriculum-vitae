@@ -78,15 +78,19 @@ export default function CardPage({ config, embedded = false }: { config: CardPag
                             </div>
                         )}
                         {item.images && item.images.length > 0 && (
-                            <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                            <div className={`mt-5 grid gap-3 ${item.image_aspect === 'portrait' ? 'grid-cols-3' : 'grid-cols-1 sm:grid-cols-3'}`}>
                                 {item.images.map((src, imageIndex) => {
                                     const imageSrc = src.startsWith('/') ? `${assetBasePath}${src}` : src;
                                     const alt = item.image_alts?.[imageIndex] || `${item.title} project image ${imageIndex + 1}`;
 
                                     return (
-                                        <figure
+                                        <a
                                             key={src}
-                                            className="group relative aspect-[4/3] overflow-hidden rounded-lg border border-neutral-200 bg-neutral-100 dark:border-neutral-800 dark:bg-neutral-800"
+                                            href={imageSrc}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            aria-label={`Open full-size image: ${alt}`}
+                                            className={`group relative overflow-hidden rounded-lg border border-neutral-200 bg-neutral-100 dark:border-neutral-800 dark:bg-neutral-800 ${item.image_aspect === 'portrait' ? 'aspect-[9/16]' : 'aspect-[4/3]'}`}
                                         >
                                             <Image
                                                 src={imageSrc}
@@ -95,7 +99,7 @@ export default function CardPage({ config, embedded = false }: { config: CardPag
                                                 sizes="(max-width: 640px) 100vw, 30vw"
                                                 className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                                             />
-                                        </figure>
+                                        </a>
                                     );
                                 })}
                             </div>
