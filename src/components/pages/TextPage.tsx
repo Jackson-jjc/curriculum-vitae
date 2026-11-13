@@ -23,7 +23,7 @@ export default function TextPage({ config, content, embedded = false }: TextPage
           <h1>{config.title}</h1>
           <p>{config.description}</p>
         </div>
-        {!embedded && <div className="cv-detail" aria-hidden="true" style={{ backgroundImage: `url("${process.env.NEXT_PUBLIC_BASE_PATH || ''}/shared-desk.webp")` }} />}
+        {!embedded && <div className="cv-detail" aria-hidden="true" style={{ backgroundImage: `url("${process.env.NEXT_PUBLIC_BASE_PATH || ''}/printed-desk.webp")` }} />}
       </header>
       <div className="cv-columns">
         {sections.length > 0 && <aside><nav aria-label={zh ? '简历目录' : 'CV contents'}>

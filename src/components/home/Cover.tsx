@@ -27,7 +27,7 @@ export default function Cover({ i18n }: { i18n: I18nRuntimeConfig }) {
           <Link className={styles.enter} href="/about/">{zh ? '关于我' : 'About me'}<ArrowUpRight size={18} aria-hidden="true" /></Link>
         </div>
         <figure className={styles.plate}>
-          <DeskPortrait alt={zh ? '中国文士敲着键盘，西方学者指向屏幕上的节点图。' : 'A Chinese scholar types while a Renaissance scholar points to a network on the screen.'} />
+          <DeskPortrait alt={zh ? '中国文士轻敲键盘，西方学者指向网点屏幕上的青绿色曲线。' : 'A Chinese scholar types while a Renaissance scholar points to a celadon curve on a halftone screen.'} />
           <figcaption><i aria-hidden="true" />{zh ? '同案' : 'At a shared desk'}</figcaption>
         </figure>
       </section>

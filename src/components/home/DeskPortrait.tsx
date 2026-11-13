@@ -12,8 +12,8 @@ const assets = process.env.NEXT_PUBLIC_BASE_PATH || '';
 const gestures = [
   { name: 'literatus-blink', x: 648, y: 318, width: 122, height: 62, animation: styles.literatus },
   { name: 'scholar-blink', x: 835, y: 225, width: 160, height: 105, animation: styles.scholar },
-  { name: 'keystroke', x: 892, y: 773, width: 185, height: 138, animation: styles.typing },
-  { name: 'point', x: 1038, y: 597, width: 228, height: 148, animation: styles.pointing },
+  { name: 'key-pivot', x: 696, y: 765, width: 366, height: 143, animation: styles.typing },
+  { name: 'stylus-point', x: 971, y: 564, width: 272, height: 188, animation: styles.pointing },
 ];
 
 export default function DeskPortrait({ alt }: { alt: string }) {
@@ -35,7 +35,7 @@ export default function DeskPortrait({ alt }: { alt: string }) {
 
   return (
     <div className={styles.portrait} data-paused={paused}>
-      <Image src={`${assets}/shared-desk.webp`} priority width={1536} height={1024}
+      <Image src={`${assets}/printed-desk.webp`} priority width={1536} height={1024}
         className={styles.painting} alt={alt} />
       {motionAllowed && <>
         <svg className={styles.motion} viewBox="0 0 1536 1024" aria-hidden="true" focusable="false">

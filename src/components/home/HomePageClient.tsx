@@ -2,6 +2,9 @@
 
 import Profile from '@/components/home/Profile';
 import About from '@/components/home/About';
+import AboutFrontispiece from './AboutFrontispiece';
+import PortfolioDirectory from './PortfolioDirectory';
+import styles from './AboutFolio.module.css';
 import SelectedPublications from '@/components/home/SelectedPublications';
 import News, { NewsItem } from '@/components/home/News';
 import PublicationsList from '@/components/publications/PublicationsList';
@@ -53,16 +56,36 @@ export default function HomePageClient({ dataByLocale, defaultLocale }: HomePage
     return null;
   }
 
+  const profile = <Profile author={data.author} social={data.social} features={data.features} researchInterests={data.researchInterests} />;
+  const about = data.pagesToShow.find(page => page.type === 'about');
+  if (!data.enableOnePageMode && about?.type === 'about') {
+    const zh = locale === 'zh';
+    return (
+      <>
+        <AboutFrontispiece zh={zh} />
+        <div className={styles.biography} id="biography">
+          {profile}
+          <div>{about.sections.filter(section => section.type === 'markdown').map(section =>
+            <About key={section.id} content={section.content || ''} title={section.title} />
+          )}</div>
+        </div>
+        <PortfolioDirectory zh={zh} />
+        <div className={styles.updates}>
+          {about.sections.map(section => {
+            if (section.type === 'publications') return <SelectedPublications key={section.id} publications={section.publications || []} title={section.title} />;
+            if (section.type === 'list') return <News key={section.id} items={section.items || []} title={section.title} />;
+            return null;
+          })}
+        </div>
+      </>
+    );
+  }
+
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 bg-background min-h-screen">
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
         <div className="lg:col-span-1">
-          <Profile
-            author={data.author}
-            social={data.social}
-            features={data.features}
-            researchInterests={data.researchInterests}
-          />
+          {profile}
         </div>
 
         <div className="lg:col-span-2 space-y-8">
