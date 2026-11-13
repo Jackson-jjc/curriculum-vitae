@@ -8,12 +8,11 @@ import styles from './DeskPortrait.module.css';
 
 const assets = process.env.NEXT_PUBLIC_BASE_PATH || '';
 // Bounds are in the original painting's 1536 × 1024 coordinate system.
-// Each strip runs from the original pose to the completed gesture in seven frames.
 const gestures = [
-  { name: 'literatus-blink', x: 648, y: 318, width: 122, height: 62, animation: styles.literatus },
-  { name: 'scholar-blink', x: 835, y: 225, width: 160, height: 105, animation: styles.scholar },
-  { name: 'key-pivot', x: 696, y: 765, width: 366, height: 143, animation: styles.typing },
-  { name: 'stylus-point', x: 971, y: 564, width: 272, height: 188, animation: styles.pointing },
+  { name: 'literatus-blink', x: 648, y: 318, width: 122, height: 62, frames: 7, animation: styles.literatus },
+  { name: 'scholar-blink', x: 835, y: 225, width: 160, height: 105, frames: 7, animation: styles.scholar },
+  { name: 'key-pivot', x: 365, y: 741, width: 746, height: 275, frames: 13, animation: styles.typing },
+  { name: 'stylus-point', x: 686, y: 532, width: 554, height: 267, frames: 13, animation: styles.pointing },
 ];
 
 export default function DeskPortrait({ alt }: { alt: string }) {
@@ -39,10 +38,10 @@ export default function DeskPortrait({ alt }: { alt: string }) {
         className={styles.painting} alt={alt} />
       {motionAllowed && <>
         <svg className={styles.motion} viewBox="0 0 1536 1024" aria-hidden="true" focusable="false">
-          {gestures.map(({ name, x, y, width, height, animation }) => (
+          {gestures.map(({ name, x, y, width, height, frames, animation }) => (
             <svg key={name} x={x} y={y} width={width} height={height} overflow="hidden">
-              <image href={`${assets}/desk-motion/${name}.webp`} width={width * 7} height={height}
-                className={animation} style={{ '--travel': `${-6 * width}px` } as CSSProperties} />
+              <image href={`${assets}/desk-motion/${name}.webp`} width={width * frames} height={height}
+                className={animation} style={{ '--travel': `${(1 - frames) * width}px` } as CSSProperties} />
             </svg>
           ))}
         </svg>

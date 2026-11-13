@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import { ArrowDown, Pause, Play } from 'lucide-react';
+import { ArrowDown } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import styles from './AboutFolio.module.css';
 
@@ -9,7 +9,6 @@ const assetRoot = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
 export default function AboutFrontispiece({ zh }: { zh: boolean }) {
   const [allowsMotion, setAllowsMotion] = useState(false);
-  const [paused, setPaused] = useState(false);
   useEffect(() => {
     const query = matchMedia('(prefers-reduced-motion: reduce)');
     const sync = () => setAllowsMotion(!query.matches);
@@ -17,7 +16,6 @@ export default function AboutFrontispiece({ zh }: { zh: boolean }) {
     query.addEventListener('change', sync);
     return () => query.removeEventListener('change', sync);
   }, []);
-  const label = paused ? (zh ? '播放群像动效' : 'Play portrait motion') : (zh ? '暂停群像动效' : 'Pause portrait motion');
 
   return (
     <header className={styles.hero}>
@@ -29,10 +27,9 @@ export default function AboutFrontispiece({ zh }: { zh: boolean }) {
       <div className={styles.group}>
         <Image src={assetRoot + '/portfolio/portrait.webp'} width={900} height={900} priority
           alt={zh ? 'Jiajun Chen 与中国文人、欧洲学者共用数位板、电子书和手机的想象群像。' : 'An imagined studio portrait of Jiajun Chen and Chinese and European scholars using a pen tablet, e-readers and a phone.'} />
-        {allowsMotion && !paused && <Image unoptimized width={249} height={315} src={assetRoot + '/portfolio/portrait-motion.webp'} className={styles.face} alt="" />}
-        {allowsMotion && <button type="button" className={styles.motionButton} aria-label={label} title={label} onClick={() => setPaused(value => !value)}>
-          {paused ? <Play size={16} aria-hidden="true" /> : <Pause size={16} aria-hidden="true" />}
-        </button>}
+        {allowsMotion && <video autoPlay muted playsInline loop disablePictureInPicture aria-hidden="true"
+          width={900} height={900} poster={assetRoot + '/portfolio/portrait.webp'}
+          src={assetRoot + '/portfolio/studio.webm'} />}
       </div>
     </header>
   );
