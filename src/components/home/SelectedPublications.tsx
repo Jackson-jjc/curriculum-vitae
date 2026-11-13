@@ -42,7 +42,9 @@ export default function SelectedPublications({ publications, title, enableOnePag
                         className="folio-entry bg-neutral-50 dark:bg-neutral-800 p-4 rounded-lg shadow-sm border border-neutral-200 dark:border-[rgba(148,163,184,0.24)] hover:shadow-lg transition-all duration-200 hover:scale-[1.02]"
                     >
                         <h3 className="font-semibold text-primary mb-2 leading-tight">
-                            <FormattedBibTeXText nodes={pub.titleNodes} fallback={pub.title} />
+                            {pub.doi ? <a href={`https://doi.org/${pub.doi}`} className="hover:underline underline-offset-4">
+                                <FormattedBibTeXText nodes={pub.titleNodes} fallback={pub.title} />
+                            </a> : <FormattedBibTeXText nodes={pub.titleNodes} fallback={pub.title} />}
                         </h3>
                         <p className="text-sm text-neutral-600 dark:text-neutral-500 mb-1">
                             {pub.authors.map((author, idx) => (

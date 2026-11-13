@@ -13,7 +13,7 @@
 }
 .academic > nav { background: var(--background); border-bottom: 1px solid var(--rule); }
 .academic > nav > div { box-shadow: none; }
-.academic .folio-wordmark { display: flex; align-items: center; gap: .65rem; font: 23px/1 Georgia, serif; letter-spacing: -.045em; }
+.academic .folio-wordmark { display: flex; align-items: center; gap: .65rem; font: 23px/1 var(--font-serif); letter-spacing: -.045em; }
 .academic main { padding-inline: clamp(20px, 5vw, 88px); }
 .academic-page { max-width: 1160px; margin: 0 auto; padding: clamp(36px,6vw,85px) 0; overflow-wrap: anywhere; }
 .academic h1, .academic h2, .academic h3 { font-family: var(--font-serif); }
@@ -25,10 +25,23 @@
 }
 .academic .folio-entry img { border-radius: 2px; }
 .academic .folio-entry > div:first-child { gap: 16px; }
-.academic .folio-entry h3 + span { flex-shrink: 0; font: 12px/1.5 "Courier New", monospace; background: transparent; color: var(--ink-soft); }
+.academic .folio-entry h3 + span { flex-shrink: 0; font: 12px/1.5 "Folio Song", "Courier New", monospace; background: transparent; color: var(--ink-soft); }
 .academic-page input { background: var(--background); }
+.academic-page:is([data-section="education"],[data-section="awards"],[data-section="research"],[data-section="publications"]) {
+  max-width: 1280px; padding-top: clamp(22px,3vw,44px);
+}
+.academic-page[data-section] .folio-entry { max-width: 1080px; width: 100%; margin-inline: auto; }
+@media (min-width: 840px) {
+  .academic-page:is([data-section="education"],[data-section="awards"],[data-section="research"]) .folio-entry {
+    display: grid; grid-template-columns: minmax(108px,.25fr) minmax(0,1fr); column-gap: clamp(20px,4vw,64px);
+  }
+  .academic-page:is([data-section="education"],[data-section="awards"],[data-section="research"]) .folio-entry > * { grid-column: 2; }
+  .academic-page:is([data-section="education"],[data-section="awards"],[data-section="research"]) .folio-entry > div:first-child { display: contents; }
+  .academic-page:is([data-section="education"],[data-section="awards"],[data-section="research"]) .folio-entry h3 { grid-column: 2; grid-row: 1; margin-bottom: 8px; }
+  .academic-page:is([data-section="education"],[data-section="awards"],[data-section="research"]) .folio-entry h3 + span { grid-column: 1; grid-row: 1; align-self: baseline; padding-left: 0; font-size: 14px; }
+}
 .academic-page button:focus-visible, .academic a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.folio-kicker { font: 12px/1.4 "Courier New", monospace; text-transform: uppercase; letter-spacing: .13em; color: var(--accent); }
+.folio-kicker { font: 12px/1.4 "Folio Song", "Courier New", monospace; text-transform: uppercase; letter-spacing: .13em; color: var(--accent); }
 .cv-heading { position: relative; display: grid; grid-template-columns: 1fr minmax(190px, 30%); gap: 26px; align-items: center; padding: 0 0 clamp(28px,4.5vw,62px); border-bottom: 1px solid var(--rule); }
 .cv-heading h1 { margin: 15px 0 18px; }
 .cv-heading p:last-child { color: var(--ink-soft); font-size: clamp(15px,1.4vw,19px); }

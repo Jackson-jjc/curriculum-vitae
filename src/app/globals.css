@@ -1,5 +1,15 @@
 @import "tailwindcss";
 
+/* Restrict the Song face to CJK so mixed-language citations keep their Latin type. */
+@font-face {
+  font-family: "Folio Song";
+  src: local("SimSun"), local("宋体"), local("Songti SC"), local("Noto Serif CJK SC"),
+       url("./fonts/folio-song-sc.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+2E80-2FFF, U+3000-303F, U+31C0-31EF, U+3400-4DBF,
+                 U+4E00-9FFF, U+F900-FAFF, U+FF01-FF60, U+20000-323AF;
+}
+
 /* Explicitly set dark mode to use class strategy */
 @variant dark (&:where(.dark, .dark *));
 
@@ -77,9 +87,9 @@
   --color-glass-shadow: var(--glass-shadow);
   
   /* Typography */
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-serif: Georgia, 'Times New Roman', serif;
-  --font-mono: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, 'Courier New', monospace;
+  --font-sans: "Folio Song", 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: "Folio Song", Georgia, 'Times New Roman', serif;
+  --font-mono: "Folio Song", 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, 'Courier New', monospace;
   
   /* Font sizes */
   --font-size-xs: 0.75rem;
@@ -126,12 +136,6 @@
   --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
   --gradient-accent: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
   --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%);
-}
-
-/* Use Source Han Serif for Chinese headings/title text via .font-serif */
-html:lang(zh),
-html[data-locale^="zh"] {
-  --font-serif: "Source Han Serif SC", "Source Han Serif CN", "Noto Serif CJK SC", "Noto Serif SC", "Songti SC", STSong, SimSun, serif;
 }
 
 /* Dark mode styles */
@@ -260,7 +264,7 @@ body {
 .folio-language {
   display: inline-flex; align-items: center; justify-content: center; gap: 7px;
   min-height: 38px; padding: 6px 13px; border: 1px solid currentColor; border-radius: 24px;
-  font: 13px/1.2 Arial, "Microsoft YaHei", sans-serif; cursor: pointer;
+  font: 13px/1.2 "Folio Song", Arial, sans-serif; cursor: pointer;
 }
 .folio-language:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .folio-language:hover { background: color-mix(in srgb,currentColor 8%,transparent); }

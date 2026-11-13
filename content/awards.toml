@@ -1,6 +1,12 @@
 type = "card"
 title = "Awards & Honours"
-description = "Recognition across research, design, robotics, innovation, and academic service."
+description = "Scholarships and awards for my work in computing and design, including support from Eurographics to attend GCH 2026."
+
+[[items]]
+title = "Eurographics Widening Participation Scholarship"
+subtitle = "Eurographics · GCH 2026"
+date = "2026"
+content = "Eurographics awarded me a [Widening Participation Scholarship](https://www.eg.org/wp/eg-widening-participation-scholarships/) to attend GCH 2026 in Barcelona."
 
 [[items]]
 title = "Top 30 Finalists Award"

@@ -1,6 +1,12 @@
 type = "card"
 title = "获奖与荣誉"
-description = "研究、设计、机器人竞赛及学生工作中的获奖记录。"
+description = "我的研究与设计获奖记录，包括 Eurographics 资助我参加 GCH 2026 的奖学金。"
+
+[[items]]
+title = "Eurographics Widening Participation Scholarship"
+subtitle = "Eurographics · GCH 2026 参会奖学金"
+date = "2026"
+content = "我获得了 [Eurographics 的参会奖学金](https://www.eg.org/wp/eg-widening-participation-scholarships/)，用于参加在巴塞罗那举办的 GCH 2026。"
 
 [[items]]
 title = "前 30 名"

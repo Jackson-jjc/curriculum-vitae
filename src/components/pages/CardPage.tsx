@@ -30,7 +30,7 @@ const markdownComponents = {
     ),
 };
 
-export default function CardPage({ config, embedded = false }: { config: CardPageConfig; embedded?: boolean }) {
+export default function CardPage({ config, embedded = false, showHeading = true }: { config: CardPageConfig; embedded?: boolean; showHeading?: boolean }) {
     const assetBasePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
     return (
@@ -39,7 +39,7 @@ export default function CardPage({ config, embedded = false }: { config: CardPag
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
         >
-            <div className={embedded ? "mb-4" : "mb-8"}>
+            {showHeading && <div className={embedded ? "mb-4" : "mb-8"}>
                 <h1 className={`${embedded ? "text-2xl" : "text-4xl"} font-serif font-bold text-primary mb-4`}>{config.title}</h1>
                 {config.description && (
                     <div className={`${embedded ? "text-base" : "text-lg"} text-neutral-600 dark:text-neutral-500 max-w-2xl leading-relaxed`}>
@@ -48,7 +48,7 @@ export default function CardPage({ config, embedded = false }: { config: CardPag
                         </ReactMarkdown>
                     </div>
                 )}
-            </div>
+            </div>}
 
             <div className={`grid ${embedded ? "gap-4" : "gap-6"}`}>
                 {config.items.map((item, index) => (

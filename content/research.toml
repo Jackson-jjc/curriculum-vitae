@@ -1,6 +1,6 @@
 type = "card"
 title = "Research & Projects"
-description = "Selected interdisciplinary projects spanning physical AI, responsible AI, digital education, sustainable supply chains, and cultural heritage."
+description = "My projects range from teaching a robot arm to dye cloth to studying how youth services can use AI."
 
 [[items]]
 title = "Physical AI Hackathon"

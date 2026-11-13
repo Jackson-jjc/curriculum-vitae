@@ -1,4 +1,4 @@
 type = "publication"
 title = "Publications"
-description = "Research across machine learning, human-computer interaction, visual analytics, and digital cultural heritage. Publication status follows my current CV."
+description = "My collaborators and I study how people look at images, how machines learn, and how to document traditional crafts."
 source = "publications.bib"

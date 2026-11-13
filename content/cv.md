@@ -18,14 +18,24 @@
 
 1. Zipeng Wu, Jiani Wei, Shiqiao Zhou, **Jiajun Chen**, Fabian Spill, and James Andrews. "Time-Series Decomposition as a Standalone Task: A Mechanism-Driven Diagnostic Benchmark." *International Conference on Machine Learning (ICML)*, 2026.
 2. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "SC-TAS: Stability-Constrained Task-Adaptive Saliency for Artifact-Aware Attention Transfer in JPEG-Compressed Images." *The Visual Computer*. Accepted; JCR Q2; CGI 2026.
-3. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "A Provenance-First Framework for Evidence-Linked FAIR Data and Visual Analytics of Chaoshan Drawnwork Heritage." *Journal on Computing and Cultural Heritage*. Accepted; AHCI and JCR Q3.
+3. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "[A Provenance-First Framework for Evidence-Linked FAIR Data and Visual Analytics of Chaoshan Drawnwork Heritage](https://doi.org/10.1145/3858626)." *Journal on Computing and Cultural Heritage*. Published online on 20 October 2026 (Just Accepted). Selected for the Visual Heritage Track at [GCH 2026](https://gch2026.virvig.eu/program/). AHCI indexed. 2024 JCI Q1 in Humanities, Multidisciplinary.
 4. **Jiajun Chen**, Ya Zhang, and Zhaoyang Chen. "分形技术在潮汕抽纱纹样生成设计中的应用研究（英文）." *印刷与数字媒体技术研究* 2025(05), 179-194. Peking University Core Journal. [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2025.05.017)
 5. **Jiajun Chen**, Xi Zhang, and Jiaen Lai. "TANGO：融合ResNeSt、CLIP 与 LLM的英国斯皮塔菲尔德丝绸的多模态分类与语义生成研究." *印刷与数字媒体技术研究*, 2026. Peking University Core Journal; publication details forthcoming.
 6. Hongxin Li, **Jiajun Chen**, Ya Zhang, and Qiang Xiong. "基于K-means聚类与HSV模型的佛山木版年画颜色计算与数字化再现研究（英文）." *印刷与数字媒体技术研究* 2026(02), 31-44. Peking University Core Journal. [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2026.02.004)
 7. **Jiajun Chen**, Shiyan Luo, Ning Wu, Zhaoyang Chen, Hongfei Yang, and Ya Zhang. "A CiteSpace-Based Comparative Analysis of China and International Embroidery Research Hotspots and Frontiers (2010-2022)." *Reviews of Adhesion and Adhesives* 11(2), 57-96, 2023. EI/ESCI indexed. [DOI](https://doi.org/10.47750/raa/11.2.04)
 8. **Jiajun Chen** and Ya Zhang. "A Study of the Fractal Design of Decorative Patterns in Chaoshan Drawnwork: An Illustration of the Julia Set." *Proceedings of the 16th International Symposium on Visual Information Communication and Interaction (VINCI)*, 1-9, 2023. ACM proceedings; EI indexed. [DOI](https://doi.org/10.1145/3615522.3615558)
 
+9. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "Gaze Stability Index (GSI): Quantifying the Impact of Image Distortion on Fixation Patterns via Fixation-Event Bootstrap Calibration." *Journal of Imaging Science and Technology*. Accepted on 18 October 2026. SCIE indexed. JIF Q4 in Imaging Science and Photographic Technology (2024).
+
+**Manuscript in revision**
+
+**Jiajun Chen**, Richard Gomer, and Vanissa Wanick. "Making Public WalkUp 3D Printing Work: Coordination Mechanisms for Trustworthy Street Fabrication." *Computer Supported Cooperative Work (CSCW)*. Revision requested.
+
 ## Research Experience
+
+**Physical AI Hackathon** · *2026*
+
+- Translated human movement into actions that a robot arm could perform for clamp-resist dyeing and block printing.
 
 **Youth Options AI Strategy Project** - *Feb-Mar 2026*
 
@@ -50,7 +60,9 @@
 - Investigated the relationships among craft, folklore, environment, and social-cultural systems in Chaoshan embroidery and drawnwork.
 - Combined computer science and graphics with traditional-craft sustainability research.
 
-## Campus Engagement
+## Mentoring and Community Engagement
+
+**Mentor** · [UK Electronics Skills Foundation (UKESF)](https://www.ukesf.org/ukesf-mentoring-programme/), 2026
 
 **The Student Experience Directorate (SED) Ambassador** - University of Southampton
 
@@ -64,9 +76,16 @@
 - Support community events and create educational content such as tutorials, walkthroughs, and case studies.
 - Provide hands-on feedback to help the Enter team understand builder needs and shape useful product improvements.
 
+**Graduate Student Association member** · *October 2021 to October 2022*
+
+- Helped organise a campus art activity that brought together students from different colleges.
+
 ## Awards & Honours
 
+- **2026:** [Eurographics Widening Participation Scholarship](https://www.eg.org/wp/eg-widening-participation-scholarships/) to attend GCH 2026.
+
 - **2026:** Physical AI Hackathon, Best Creative Award
+- **2026:** Google AI Vibe-a-thon, Shanghai, Top 30 Finalists Award for MeYou
 - **2025:** China Star Design Award, Bronze Award
 - **2023:** RoboCom Robotics Developer Competition (CAIA), First Prize
 - **2023:** National Scholarship, Zhongkai University of Agriculture and Engineering

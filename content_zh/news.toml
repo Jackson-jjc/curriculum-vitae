@@ -1,5 +1,17 @@
 [[news]]
 date = "2026"
+content = "我获得了 Eurographics Widening Participation Scholarship，用于参加 GCH 2026。我的潮汕抽纱研究入选会议的 Visual Heritage 专题。"
+
+[[news]]
+date = "2026"
+content = "Journal of Imaging Science and Technology 已录用我们用眼动数据研究图像失真的论文。"
+
+[[news]]
+date = "2026"
+content = "我开始担任英国电子技能基金会（UKESF）的导师。"
+
+[[news]]
+date = "2026"
 content = "MeYou 在上海举办的 2026 Google AI Vibe-a-thon 中进入前 30 名。"
 
 [[news]]
@@ -16,4 +28,4 @@ content = "获 Physical AI Hackathon 最佳创意奖。"
 
 [[news]]
 date = "2026"
-content = "图像处理研究获 The Visual Computer 录用。关于文化遗产数据来源的研究获 Journal on Computing and Cultural Heritage 录用。"
+content = "图像处理研究获 The Visual Computer 录用。"

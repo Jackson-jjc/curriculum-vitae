@@ -18,10 +18,10 @@
   gap: 18px;
 }
 .masthead { border-bottom: 1px solid #cfc6b7; min-height: 82px; }
-.brand { display: flex; align-items: center; gap: 12px; font: 21px/1.1 Georgia, serif; }
+.brand { display: flex; align-items: center; gap: 12px; font: 21px/1.1 var(--font-serif); }
 
 .geography, .eyebrow, .folio > span {
-  font: 11px/1.5 "Courier New", monospace;
+  font: 11px/1.5 "Folio Song", "Courier New", monospace;
   text-transform: uppercase; letter-spacing: .11em;
 }
 .geography i { color: var(--red); margin-inline: .45em; font-style: normal; }
@@ -42,8 +42,8 @@
 .enter:hover svg { transform: translate(2px,-2px); }
 .enter:focus-visible { outline: 2px solid var(--red); outline-offset: 4px; }
 .plate { margin: 0; align-self: center; mix-blend-mode: multiply; animation: unveil 1.25s cubic-bezier(.18,.75,.25,1) both; }
-.plate figcaption { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin-top: 12px; font: italic 15px/1.4 Georgia, serif; color: #685f51; }
-.plate figcaption span { font: 13px/1.4 "KaiTi", serif; letter-spacing: .15em; }
+.plate figcaption { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin-top: 12px; font: italic 15px/1.4 var(--font-serif); color: #685f51; }
+.plate figcaption:lang(zh) { font-style: normal; }
 .plate figcaption i { width: 24px; height: 1px; background: #b8a590; }
 .folio { border-top: 1px solid #cfc6b7; padding: 20px 0; color: #5c594e; }
 .folio p { font-size: 12px; margin: 0; }
