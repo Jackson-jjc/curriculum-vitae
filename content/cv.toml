@@ -1,3 +1,4 @@
 type = "text"
-title = "CV"
+title = "Curriculum vitae"
+description = "PhD researcher in computer science, University of Southampton"
 source = "cv.md"

@@ -1,0 +1,48 @@
+type = "card"
+title = "研究与项目"
+description = "我参与的项目涉及机器人、青年服务、在线教育、服装供应链和潮汕传统工艺。"
+
+[[items]]
+title = "Physical AI Hackathon"
+subtitle = "最佳创意奖"
+date = "2026"
+content = "我们开发了一套 AI 架构，把人或动物的动作转换为不同机器人能够执行的指令。演示中，我们让机械臂完成了夹染和木版印花。"
+tags = ["物理人工智能", "机器人", "动作迁移", "传统工艺", "扎染"]
+images = [
+  "/projects/physical-ai-robot.jpg",
+  "/projects/physical-ai-presentation.jpg",
+  "/projects/physical-ai-award.jpg"
+]
+image_alts = [
+  "机械臂在 Physical AI Hackathon 上演示纺织工序",
+  "现场介绍机械臂扎染的操作流程",
+  "Physical AI Hackathon 颁奖现场"
+]
+
+[[items]]
+title = "Youth Options 青年服务 AI 策略项目"
+subtitle = "数据分析与负责任的 AI 应用"
+date = "2026年2月至3月"
+content = "我分析了机构数据，评估团队在青年服务中的实际需求，并和团队一起梳理服务交付、青年参与及内部运营中可以尝试使用 AI 的环节与风险。"
+tags = ["负责任的人工智能", "数据分析", "策略"]
+
+[[items]]
+title = "IBM SkillsBuild 创新挑战赛"
+subtitle = "银奖"
+date = "2025年3月至4月"
+content = "我从学习者的角度做了 SWOT 分析，考察课程设置、使用体验和学生参与的机会，并提出一份五年计划，涵盖 AI、编程和其他数字技能课程。"
+tags = ["用户研究", "数字教育", "策略"]
+
+[[items]]
+title = "可持续时尚与公平贸易供应链研究"
+subtitle = "核心成员"
+date = "2025年2月至3月"
+content = "我参与市场调研、竞品和产品分析，以及供应商评估。我们以英国罗素集团高校为研究对象，提出公平贸易服装供应链的评价方案。研究报告和汇报获得了校方与服装供应商的认可。"
+tags = ["可持续发展", "市场研究", "供应链"]
+
+[[items]]
+title = "潮汕刺绣与抽纱的文化生态研究"
+subtitle = "项目负责人 · 广东省科技创新战略专项资金（pdjh2023b0268）"
+date = "2023-2025"
+content = "我研究潮汕刺绣与抽纱工艺同当地民俗、环境和社会生活的关系，并结合计算机科学和图形学方法，探讨传统工艺怎样延续。"
+tags = ["项目主持", "数字文化遗产", "计算设计"]

@@ -1,3 +1,3 @@
-I am a postgraduate researcher at the University of Southampton. My research sits at the intersection of human-computer interaction, visual analytics, responsible AI, and digital cultural heritage. I am interested in turning evidence, cultural knowledge, and emerging technologies into systems and strategies that people can trust and use.
+I studied information technology in Guilin and visual communication design in Guangzhou before starting a PhD in computer science at the University of Southampton. During my master’s, I also spent a semester at Edinburgh Napier University.
 
-My academic background spans visual communication design, information technology, and computer science, giving me an interdisciplinary foundation across design, computation, and emerging technologies.
+I study how people use data and AI to make sense of cultural material. In my work on Chaoshan drawnwork, I trace visual patterns back to their sources. I also study human–computer interaction and responsible AI, including how youth services might use AI in their day-to-day work.

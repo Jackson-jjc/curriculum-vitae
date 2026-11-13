@@ -1,0 +1,52 @@
+.portrait {
+  position: relative;
+  isolation: isolate;
+}
+.painting {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.motion {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.literatus { animation: blink 5.6s steps(6, end) -3.9s infinite; }
+.scholar { animation: blink 6.8s steps(6, end) -3.6s infinite; }
+.typing { animation: keystroke 4.8s steps(6, end) -2.6s infinite; }
+.pointing { animation: point 6.2s steps(6, end) -.7s infinite; }
+@keyframes blink {
+  0%, 89%, 95%, 100% { transform: translateX(0); }
+  91%, 92% { transform: translateX(var(--travel)); }
+}
+@keyframes keystroke {
+  0%, 43%, 55%, 62%, 76%, 100% { transform: translateX(0); }
+  49%, 69% { transform: translateX(var(--travel)); }
+}
+@keyframes point {
+  0%, 48%, 85%, 100% { transform: translateX(0); }
+  62%, 70% { transform: translateX(var(--travel)); }
+}
+.portrait[data-paused='true'] .motion image { animation-play-state: paused; }
+.toggle {
+  position: absolute;
+  right: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid #c9c2b3;
+  border-radius: 50%;
+  color: #524a3c;
+  background: #f7f2e9;
+  cursor: pointer;
+}
+.toggle:hover, .toggle:focus-visible { border-color: #93402e; color: #93402e; }
+.toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .motion, .toggle { display: none; }
+}

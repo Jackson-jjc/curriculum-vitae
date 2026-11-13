@@ -1,14 +1,14 @@
 .cover {
-  --ink: #272922;
-  --paper: #f7f2e9;
-  --red: #943c2f;
+  --ink: var(--folio-ink);
+  --paper: var(--folio-paper);
+  --red: var(--folio-red);
   min-height: 100svh;
   display: flex;
   flex-direction: column;
   overflow: clip;
   background: var(--paper);
   color: var(--ink);
-  font-family: Arial, "Microsoft YaHei", sans-serif;
+  font-family: var(--font-sans);
   padding-inline: clamp(20px, 4.5vw, 88px);
 }
 .masthead, .folio {
@@ -19,12 +19,7 @@
 }
 .masthead { border-bottom: 1px solid #cfc6b7; min-height: 82px; }
 .brand { display: flex; align-items: center; gap: 12px; font: 21px/1.1 Georgia, serif; }
-.seal {
-  color: #fff3df; background: var(--red); border-radius: 3px 1px 3px 2px;
-  padding: 2px; width: 33px; height: 35px;
-  display: grid; place-items: center; font: 25px/1 "KaiTi", "STKaiti", serif;
-  outline: 1px solid #f4ddc6; outline-offset: -4px;
-}
+
 .geography, .eyebrow, .folio > span {
   font: 11px/1.5 "Courier New", monospace;
   text-transform: uppercase; letter-spacing: .11em;
@@ -47,13 +42,6 @@
 .enter:hover svg { transform: translate(2px,-2px); }
 .enter:focus-visible { outline: 2px solid var(--red); outline-offset: 4px; }
 .plate { margin: 0; align-self: center; mix-blend-mode: multiply; animation: unveil 1.25s cubic-bezier(.18,.75,.25,1) both; }
-.mount { position: relative; }
-.art { width: 100%; height: auto; display: block; }
-.signal {
-  position: absolute; left: 83.8%; top: 66.8%; width: 1.8%; aspect-ratio: 1;
-  border-radius: 50%; border: 1.5px solid #bcfffa; transform: translate(-50%,-50%);
-  animation: inference 1.55s ease-out .5s 2 both;
-}
 .plate figcaption { display: flex; justify-content: flex-end; align-items: center; gap: 10px; margin-top: 12px; font: italic 15px/1.4 Georgia, serif; color: #685f51; }
 .plate figcaption span { font: 13px/1.4 "KaiTi", serif; letter-spacing: .15em; }
 .plate figcaption i { width: 24px; height: 1px; background: #b8a590; }
@@ -61,13 +49,13 @@
 .folio p { font-size: 12px; margin: 0; }
 .folio b { color: var(--red); font-weight: normal; margin: 0 6px; }
 @keyframes unveil { from { opacity: 0; transform: translate(18px,12px) scale(.98); clip-path: inset(0 90% 0 0); } to { opacity: 1; transform: none; clip-path: inset(0); } }
-@keyframes inference { 0% { opacity: 0; scale: .6; } 28% { opacity: 1; } 100% { opacity: 0; scale: 2.4; } }
+
 @media (max-width: 700px) {
   .masthead { min-height: 62px; }
   .brand { font-size: 17px; gap: 7px; }
   .geography { font-size: 9px; letter-spacing: .025em; }
   .geography i { margin-inline: 0; }
-  .seal { width: 27px; height: 29px; font-size: 21px; }
+
   .spread { grid-template-columns: 1fr; align-content: center; gap: 27px; padding-block: 32px 22px; }
   .copy { padding: 0; }
   .eyebrow { margin-bottom: 15px; font-size: 10px; }
@@ -81,5 +69,7 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .cover *, .cover *::after { animation: none; transition: none; }
-  .signal { display: none; }
+
 }
+.controls { display: flex; align-items: center; gap: clamp(12px, 2vw, 28px); }
+@media (max-width: 500px) { .geography { display: none; } }

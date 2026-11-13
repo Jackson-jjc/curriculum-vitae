@@ -181,9 +181,9 @@ export default function Navigation({
                 >
                   <Link
                     href="/"
-                    className="text-xl lg:text-2xl font-serif font-semibold text-primary hover:text-accent transition-colors duration-200"
+                    className="folio-wordmark text-xl lg:text-2xl font-serif font-semibold text-primary hover:text-accent transition-colors duration-200"
                   >
-                    {effectiveSiteTitle}
+                    <span className="folio-seal" aria-hidden="true">JC</span>{effectiveSiteTitle}
                   </Link>
                 </motion.div>
 
@@ -242,14 +242,14 @@ export default function Navigation({
                         );
                       })}
                     </div>
-                    <LanguageToggle i18n={i18n} />
                     <ThemeToggle />
+                    <LanguageToggle i18n={i18n} />
                   </div>
                 </div>
 
                 <div className="lg:hidden flex items-center space-x-2">
-                  <LanguageToggle i18n={i18n} />
                   <ThemeToggle />
+                  <LanguageToggle i18n={i18n} />
                   <Disclosure.Button className="inline-flex items-center justify-center p-2 rounded-md text-neutral-600 hover:text-primary hover:bg-neutral-100 dark:hover:bg-neutral-800 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-accent transition-colors duration-200">
                     <span className="sr-only">{messages.navigation.openMainMenu}</span>
                     <motion.div

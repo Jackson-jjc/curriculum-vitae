@@ -1,3 +1,4 @@
+import './academic.css';
 import Navigation from '@/components/layout/Navigation';
 import Footer from '@/components/layout/Footer';
 import { getConfig, type SiteConfig } from '@/lib/config';
@@ -43,7 +44,7 @@ export default function AcademicLayout({
   } = buildLocalizedConfigMaps(targetLocales);
 
   return (
-    <>
+    <div className="academic">
       <Navigation
         items={config.navigation}
         siteTitle={config.site.title}
@@ -60,6 +61,6 @@ export default function AcademicLayout({
         lastUpdatedByLocale={lastUpdatedByLocale}
         defaultLocale={runtimeI18n.defaultLocale}
       />
-    </>
+    </div>
   );
 }

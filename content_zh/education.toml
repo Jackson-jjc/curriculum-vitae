@@ -1,0 +1,31 @@
+type = "card"
+title = "教育经历"
+description = "我先后学习了信息技术、视觉传达设计和计算机科学。"
+
+[[items]]
+title = "计算机科学博士"
+subtitle = "南安普顿大学"
+date = "2024-2027"
+content = "计算机科学博士在读。"
+tags = ["计算机科学"]
+
+[[items]]
+title = "艺术设计硕士"
+subtitle = "仲恺农业工程学院"
+date = "2021-2024"
+content = "研究方向为视觉传达设计，获国家奖学金。"
+tags = ["视觉传达设计", "国家奖学金"]
+
+[[items]]
+title = "艺术与创意产业学院"
+subtitle = "爱丁堡龙比亚大学"
+date = "2023年9月至2024年1月"
+content = "获爱丁堡龙比亚大学全额奖学金，赴该校交流学习。"
+tags = ["全额奖学金"]
+
+[[items]]
+title = "工学学士"
+subtitle = "桂林电子科技大学"
+date = "2016-2020"
+content = "所学方向为信息技术。"
+tags = ["信息技术"]

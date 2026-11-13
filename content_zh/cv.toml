@@ -1,0 +1,4 @@
+type = "text"
+title = "个人简历"
+description = "南安普顿大学计算机科学博士研究生"
+source = "cv.md"

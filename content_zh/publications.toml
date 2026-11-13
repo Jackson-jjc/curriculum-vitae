@@ -1,0 +1,4 @@
+type = "publication"
+title = "学术论文"
+description = "我的论文涉及机器学习、人机交互、可视分析和数字文化遗产。"
+source = "publications.bib"
