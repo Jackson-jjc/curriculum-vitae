@@ -6,8 +6,8 @@ import { useEffect, useState } from 'react';
 import styles from './AboutFolio.module.css';
 
 const assetRoot = process.env.NEXT_PUBLIC_BASE_PATH || '';
-const portrait = assetRoot + '/portfolio/portrait.webp?pose=writing';
-const motion = assetRoot + '/portfolio/studio.webm?pose=listening';
+const portrait = assetRoot + '/portfolio/portrait.webp?pose=painter';
+const motion = assetRoot + '/portfolio/studio.webm?pose=painter';
 
 export default function AboutFrontispiece({ zh }: { zh: boolean }) {
   const [allowsMotion, setAllowsMotion] = useState(false);
@@ -28,7 +28,7 @@ export default function AboutFrontispiece({ zh }: { zh: boolean }) {
       </div>
       <div className={styles.group}>
         <Image src={portrait} width={900} height={900} priority
-          alt={zh ? 'Jiajun Chen 与中国文人、欧洲学者共用数位板、电子书和手机的想象群像。' : 'An imagined studio portrait of Jiajun Chen and Chinese and European scholars using a pen tablet, e-readers and a phone.'} />
+          alt={zh ? '一位明代青年画师低头在数位板上描花纹，身旁的中西方人物拿着手机与电子书。' : 'A young Ming painter looks down as he traces a floral pattern on a tablet. Chinese and European figures gather around him with a phone and e-readers.'} />
         {allowsMotion && <video autoPlay muted playsInline loop disablePictureInPicture aria-hidden="true"
           width={900} height={900} poster={portrait} src={motion} />}
       </div>
