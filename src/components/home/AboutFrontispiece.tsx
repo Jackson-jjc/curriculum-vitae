@@ -6,6 +6,8 @@ import { useEffect, useState } from 'react';
 import styles from './AboutFolio.module.css';
 
 const assetRoot = process.env.NEXT_PUBLIC_BASE_PATH || '';
+const portrait = assetRoot + '/portfolio/portrait.webp?pose=writing';
+const motion = assetRoot + '/portfolio/studio.webm?pose=writing';
 
 export default function AboutFrontispiece({ zh }: { zh: boolean }) {
   const [allowsMotion, setAllowsMotion] = useState(false);
@@ -25,11 +27,10 @@ export default function AboutFrontispiece({ zh }: { zh: boolean }) {
         <a href="#biography"><ArrowDown size={17} aria-hidden="true" />{zh ? '关于我' : 'About me'}</a>
       </div>
       <div className={styles.group}>
-        <Image src={assetRoot + '/portfolio/portrait.webp'} width={900} height={900} priority
+        <Image src={portrait} width={900} height={900} priority
           alt={zh ? 'Jiajun Chen 与中国文人、欧洲学者共用数位板、电子书和手机的想象群像。' : 'An imagined studio portrait of Jiajun Chen and Chinese and European scholars using a pen tablet, e-readers and a phone.'} />
         {allowsMotion && <video autoPlay muted playsInline loop disablePictureInPicture aria-hidden="true"
-          width={900} height={900} poster={assetRoot + '/portfolio/portrait.webp'}
-          src={assetRoot + '/portfolio/studio.webm'} />}
+          width={900} height={900} poster={portrait} src={motion} />}
       </div>
     </header>
   );
