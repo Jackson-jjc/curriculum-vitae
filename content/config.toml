@@ -34,7 +34,7 @@ en = "English"
 title = "About"
 type = "page"
 target = "about"
-href = "/"
+href = "/about"
 
 [[navigation]]
 title = "Research"

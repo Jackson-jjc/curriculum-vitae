@@ -1,12 +1,9 @@
 import type { Metadata } from 'next';
 import './globals.css';
-import Navigation from '@/components/layout/Navigation';
-import Footer from '@/components/layout/Footer';
 import { ThemeProvider } from '@/components/ui/ThemeProvider';
 import { LocaleProvider } from '@/components/ui/LocaleProvider';
 import { getConfig } from '@/lib/config';
 import { getRuntimeI18nConfig } from '@/lib/i18n/config';
-import type { SiteConfig } from '@/lib/config';
 
 export async function generateMetadata(): Promise<Metadata> {
   const config = getConfig();
@@ -89,31 +86,6 @@ function buildLocaleBootstrapScript(config: ReturnType<typeof getRuntimeI18nConf
   `;
 }
 
-function buildLocalizedConfigMaps(
-  locales: string[]
-): {
-  navigationByLocale: Record<string, SiteConfig['navigation']>;
-  siteTitleByLocale: Record<string, string>;
-  lastUpdatedByLocale: Record<string, string | undefined>;
-} {
-  const navigationByLocale: Record<string, SiteConfig['navigation']> = {};
-  const siteTitleByLocale: Record<string, string> = {};
-  const lastUpdatedByLocale: Record<string, string | undefined> = {};
-
-  for (const locale of locales) {
-    const localizedConfig = getConfig(locale);
-    navigationByLocale[locale] = localizedConfig.navigation;
-    siteTitleByLocale[locale] = localizedConfig.site.title;
-    lastUpdatedByLocale[locale] = localizedConfig.site.last_updated;
-  }
-
-  return {
-    navigationByLocale,
-    siteTitleByLocale,
-    lastUpdatedByLocale,
-  };
-}
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -122,14 +94,6 @@ export default function RootLayout({
   const config = getConfig();
   const assetBasePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
   const runtimeI18n = getRuntimeI18nConfig(config.i18n);
-  const targetLocales = runtimeI18n.enabled ? runtimeI18n.locales : [runtimeI18n.defaultLocale];
-
-  const {
-    navigationByLocale,
-    siteTitleByLocale,
-    lastUpdatedByLocale,
-  } = buildLocalizedConfigMaps(targetLocales);
-
   return (
     <html lang={runtimeI18n.defaultLocale} className="scroll-smooth" suppressHydrationWarning>
       <head>
@@ -163,22 +127,7 @@ export default function RootLayout({
       <body className="font-sans antialiased">
         <ThemeProvider>
           <LocaleProvider config={runtimeI18n}>
-            <Navigation
-              items={config.navigation}
-              siteTitle={config.site.title}
-              enableOnePageMode={config.features.enable_one_page_mode}
-              i18n={runtimeI18n}
-              itemsByLocale={navigationByLocale}
-              siteTitleByLocale={siteTitleByLocale}
-            />
-            <main className="min-h-screen pt-16 lg:pt-20">
-              {children}
-            </main>
-            <Footer
-              lastUpdated={config.site.last_updated}
-              lastUpdatedByLocale={lastUpdatedByLocale}
-              defaultLocale={runtimeI18n.defaultLocale}
-            />
+            {children}
           </LocaleProvider>
         </ThemeProvider>
       </body>
