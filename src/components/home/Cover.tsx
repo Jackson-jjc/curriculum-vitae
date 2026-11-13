@@ -24,7 +24,7 @@ export default function Cover({ i18n }: { i18n: I18nRuntimeConfig }) {
           <p className={styles.eyebrow}><span aria-hidden="true" />{zh ? '学术主页' : 'Academic portfolio'}</p>
           <h1 id="cover-name" lang="en">Jiajun <em>Chen</em></h1>
           <p className={styles.role}>{zh ? '计算机科学博士研究生' : 'PhD researcher in computer science'}<br />{zh ? '南安普顿大学' : 'University of Southampton'}</p>
-          <Link className={styles.enter} href="/cv/">{zh ? '进入简历' : 'Enter CV'}<ArrowUpRight size={18} aria-hidden="true" /></Link>
+          <Link className={styles.enter} href="/about/">{zh ? '关于我' : 'About me'}<ArrowUpRight size={18} aria-hidden="true" /></Link>
         </div>
         <figure className={styles.plate}>
           <DeskPortrait alt={zh ? '中国文士敲着键盘，西方学者指向屏幕上的节点图。' : 'A Chinese scholar types while a Renaissance scholar points to a network on the screen.'} />
