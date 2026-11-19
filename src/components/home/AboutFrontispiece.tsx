@@ -6,8 +6,8 @@ import { useEffect, useState } from 'react';
 import styles from './AboutFolio.module.css';
 
 const assetRoot = process.env.NEXT_PUBLIC_BASE_PATH || '';
-const portrait = assetRoot + '/portfolio/portrait.webp?pose=painter';
-const motion = assetRoot + '/portfolio/studio.webm?pose=painter';
+const portrait = assetRoot + '/portfolio/portrait.webp?pose=six-scholars';
+const motion = assetRoot + '/portfolio/studio.webm?pose=six-scholars';
 
 export default function AboutFrontispiece({ zh }: { zh: boolean }) {
   const [allowsMotion, setAllowsMotion] = useState(false);
@@ -28,7 +28,7 @@ export default function AboutFrontispiece({ zh }: { zh: boolean }) {
       </div>
       <div className={styles.group}>
         <Image src={portrait} width={900} height={900} priority
-          alt={zh ? '一位明代青年画师低头在数位板上描花纹，身旁的中西方人物拿着手机与电子书。' : 'A young Ming painter looks down as he traces a floral pattern on a tablet. Chinese and European figures gather around him with a phone and e-readers.'} />
+          alt={zh ? '一位明代青年画师低头在数位板上描花纹，身旁的中西方人物拿着手机与电子书。' : 'A young Ming painter looks down as he traces a floral pattern on a tablet. Five Chinese and European companions gather around him with a phone and e-readers.'} />
         {allowsMotion && <video autoPlay muted playsInline loop disablePictureInPicture aria-hidden="true"
           width={900} height={900} poster={portrait} src={motion} />}
       </div>
