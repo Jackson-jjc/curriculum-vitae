@@ -7,7 +7,7 @@ import styles from './AboutFolio.module.css';
 
 const assetRoot = process.env.NEXT_PUBLIC_BASE_PATH || '';
 const portrait = assetRoot + '/portfolio/portrait.webp?pose=six-scholars';
-const motion = assetRoot + '/portfolio/studio.webm?pose=six-gentle';
+const motion = assetRoot + '/portfolio/studio.webm?pose=six-continuous';
 
 export default function AboutFrontispiece({ zh }: { zh: boolean }) {
   const [allowsMotion, setAllowsMotion] = useState(false);
