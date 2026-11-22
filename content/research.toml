@@ -20,6 +20,12 @@ image_alts = [
 ]
 
 [[items]]
+title = "Rice Radar"
+subtitle = "Cooking away from home"
+date = "March–April 2026"
+content = "I led product design and development for Chinese people living abroad who want to cook dishes from home. Rice Radar helps them find ingredients locally and choose recipes."
+
+[[items]]
 title = "Youth Options AI Strategy Project"
 subtitle = "Data analysis and responsible-AI strategy"
 date = "Feb-Mar 2026"

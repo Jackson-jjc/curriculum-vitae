@@ -20,6 +20,12 @@ image_alts = [
 ]
 
 [[items]]
+title = "Rice Radar「中国胃」"
+subtitle = "海外华人饮食服务"
+date = "2026年3月至4月"
+content = "我负责产品设计与开发，围绕海外华人做家乡菜时遇到的问题，设计了查找当地食材和推荐菜谱的功能。"
+
+[[items]]
 title = "Youth Options 青年服务 AI 策略项目"
 subtitle = "数据分析与负责任的 AI 应用"
 date = "2026年2月至3月"

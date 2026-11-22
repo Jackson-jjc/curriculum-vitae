@@ -27,6 +27,12 @@ image_alts = [
 image_aspect = "portrait"
 
 [[items]]
+title = "Second Prize, WaytoAGI × Enter.pro OPC Programme"
+subtitle = "Rice Radar"
+date = "2026"
+content = "I received second prize for Rice Radar. WaytoAGI lists the project under its Chinese name, 中国胃地图. [Winning projects on WaytoAGI](https://www.waytoagi.com/partnership/#:~:text=OPC%E5%88%9B%E9%80%A0%E8%90%A5)"
+
+[[items]]
 title = "Best Creative Award"
 subtitle = "Physical AI Hackathon"
 date = "2026"

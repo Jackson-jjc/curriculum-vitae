@@ -17,21 +17,25 @@
 ## 学术论文
 
 1. Zipeng Wu, Jiani Wei, Shiqiao Zhou, **Jiajun Chen**, Fabian Spill, and James Andrews. "Time-Series Decomposition as a Standalone Task: A Mechanism-Driven Diagnostic Benchmark." *International Conference on Machine Learning (ICML)*, 2026.
-2. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "SC-TAS: Stability-Constrained Task-Adaptive Saliency for Artifact-Aware Attention Transfer in JPEG-Compressed Images." *The Visual Computer*. Accepted; JCR Q2; CGI 2026.
-3. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "[A Provenance-First Framework for Evidence-Linked FAIR Data and Visual Analytics of Chaoshan Drawnwork Heritage](https://doi.org/10.1145/3858626)." *Journal on Computing and Cultural Heritage*. Published online on 20 October 2026 (Just Accepted). Selected for the Visual Heritage Track at [GCH 2026](https://gch2026.virvig.eu/program/). AHCI indexed. 2024 JCI Q1 in Humanities, Multidisciplinary.
-4. **Jiajun Chen**, Ya Zhang, and Zhaoyang Chen. "分形技术在潮汕抽纱纹样生成设计中的应用研究（英文）." *印刷与数字媒体技术研究* 2025(05), 179-194. Peking University Core Journal. [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2025.05.017)
-5. **Jiajun Chen**, Xi Zhang, and Jiaen Lai. "TANGO：融合ResNeSt、CLIP 与 LLM的英国斯皮塔菲尔德丝绸的多模态分类与语义生成研究." *印刷与数字媒体技术研究*, 2026. Peking University Core Journal; publication details forthcoming.
-6. Hongxin Li, **Jiajun Chen**, Ya Zhang, and Qiang Xiong. "基于K-means聚类与HSV模型的佛山木版年画颜色计算与数字化再现研究（英文）." *印刷与数字媒体技术研究* 2026(02), 31-44. Peking University Core Journal. [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2026.02.004)
+2. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "SC-TAS: Stability-Constrained Task-Adaptive Saliency for Artifact-Aware Attention Transfer in JPEG-Compressed Images." *The Visual Computer*. 已接收，CGI 2026。SCIE，JCR Q2（2025，软件工程）。
+3. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "[A Provenance-First Framework for Evidence-Linked FAIR Data and Visual Analytics of Chaoshan Drawnwork Heritage](https://doi.org/10.1145/3858626)." *Journal on Computing and Cultural Heritage*. 2026 年 10 月 20 日在线发表，入选 [GCH 2026](https://gch2026.virvig.eu/program/) Visual Heritage Track。 SCIE、AHCI，JCR Q3（2025，计算机科学跨学科应用）。
+4. **Jiajun Chen**, Ya Zhang, and Zhaoyang Chen. "分形技术在潮汕抽纱纹样生成设计中的应用研究（英文）." *印刷与数字媒体技术研究* 2025(05), 179-194. 中文核心。 [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2025.05.017)
+5. **Jiajun Chen**, Xi Zhang, and Jiaen Lai. "TANGO：融合ResNeSt、CLIP 与 LLM的英国斯皮塔菲尔德丝绸的多模态分类与语义生成研究." *印刷与数字媒体技术研究*, 2026. 中文核心，卷期待定。
+6. Hongxin Li, **Jiajun Chen**, Ya Zhang, and Qiang Xiong. "基于K-means聚类与HSV模型的佛山木版年画颜色计算与数字化再现研究（英文）." *印刷与数字媒体技术研究* 2026(02), 31-44. 中文核心。 [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2026.02.004)
 7. **Jiajun Chen**, Shiyan Luo, Ning Wu, Zhaoyang Chen, Hongfei Yang, and Ya Zhang. "A CiteSpace-Based Comparative Analysis of China and International Embroidery Research Hotspots and Frontiers (2010-2022)." *Reviews of Adhesion and Adhesives* 11(2), 57-96, 2023. EI/ESCI indexed. [DOI](https://doi.org/10.47750/raa/11.2.04)
 8. **Jiajun Chen** and Ya Zhang. "A Study of the Fractal Design of Decorative Patterns in Chaoshan Drawnwork: An Illustration of the Julia Set." *Proceedings of the 16th International Symposium on Visual Information Communication and Interaction (VINCI)*, 1-9, 2023. ACM proceedings; EI indexed. [DOI](https://doi.org/10.1145/3615522.3615558)
 
-9. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "Gaze Stability Index (GSI): Quantifying the Impact of Image Distortion on Fixation Patterns via Fixation-Event Bootstrap Calibration." *Journal of Imaging Science and Technology*. Accepted on 18 October 2026. SCIE indexed. JIF Q4 in Imaging Science and Photographic Technology (2024).
+9. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "Gaze Stability Index (GSI): Quantifying the Impact of Image Distortion on Fixation Patterns via Fixation-Event Bootstrap Calibration." *Journal of Imaging Science and Technology*. 2026 年 10 月 18 日接收。 SCIE，JCR Q4（2025，成像科学与摄影技术）。
 
 **修回中的稿件**
 
 **Jiajun Chen**, Richard Gomer, and Vanissa Wanick. "Making Public WalkUp 3D Printing Work: Coordination Mechanisms for Trustworthy Street Fabrication." *Computer Supported Cooperative Work (CSCW)*. Revision requested.
 
 ## 研究经历
+
+**Rice Radar「中国胃」** · *2026年3月至4月*
+
+- 我负责产品设计与开发，围绕海外华人做家乡菜时遇到的问题，设计了查找当地食材和推荐菜谱的功能。
 
 **Physical AI Hackathon** · *2026年*
 
@@ -81,6 +85,8 @@
 - 参与组织校内艺术活动，邀请其他学院的学生共同创作。
 
 ## 获奖与荣誉
+
+- **2026** · Rice Radar「中国胃」 — WaytoAGI × Enter.pro OPC 创造营二等奖。 [WaytoAGI 获奖作品展示](https://www.waytoagi.com/partnership/#:~:text=OPC%E5%88%9B%E9%80%A0%E8%90%A5)
 
 - **2026年** · 获 [Eurographics Widening Participation Scholarship](https://www.eg.org/wp/eg-widening-participation-scholarships/)，资助参加 GCH 2026。
 
