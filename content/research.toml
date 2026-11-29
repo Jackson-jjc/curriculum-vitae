@@ -21,11 +21,16 @@ image_alts = [
 
 [[items]]
 title = "DeTime and EchoTime"
+project_links = [
+  { label = "DeTime", url = "https://github.com/systems-mechanobiology/DeTime" },
+  { label = "EchoTime", url = "https://zipengwu.me/EchoTime/" }
+]
 subtitle = "Time-series infrastructure"
 content = "I helped design two research tools with colleagues at the University of Birmingham. [DeTime](https://github.com/systems-mechanobiology/DeTime) separates signals into components such as trends and cycles. [EchoTime](https://zipengwu.me/EchoTime/) compares series and shows which features, such as shape or rhythm, account for a match."
 
 [[items]]
 title = "TOMC Memory"
+project_links = [{ label = "TOMC Memory", url = "https://github.com/ZipengWu365/TOMC" }]
 subtitle = "Context and task memory for AI assistants"
 content = "I contributed to the design of [TOMC Memory](https://github.com/ZipengWu365/TOMC). It helps an assistant resume work by selecting relevant passages from earlier conversations and recalling saved decisions, constraints and unfinished tasks."
 
