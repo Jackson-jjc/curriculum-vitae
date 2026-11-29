@@ -33,6 +33,18 @@
 
 ## 研究经历
 
+**DeTime 与 EchoTime**
+
+- 我与伯明翰大学的研究伙伴一起参与了两款工具的设计。[DeTime](https://github.com/systems-mechanobiology/DeTime) 将信号分解为趋势、周期等成分。[EchoTime](https://zipengwu.me/EchoTime/) 比较不同序列，并指出它们在哪些时段、形状或节奏上相似。
+
+**TOMC Memory**
+
+- 我参与了 [TOMC Memory](https://github.com/ZipengWu365/TOMC) 的设计。助手继续一项工作时，可以从历史对话中提取相关片段，找回之前保存的决定、约束和待办事项。
+
+**AIRR-GW · 面向视觉–语言–动作策略的语言与动作时间序列编码** · *2026*
+
+- 我在英国 AI Research Resource 算力项目中协助模型训练并参与视觉方面的工作。团队研究如何将语言和机器人动作编码为更短的序列，供视觉–语言–动作模型使用。
+
 **Rice Radar「中国胃」** · *2026年3月至4月*
 
 - 我负责产品设计与开发，围绕海外华人做家乡菜时遇到的问题，设计了查找当地食材和推荐菜谱的功能。

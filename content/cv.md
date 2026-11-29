@@ -33,6 +33,18 @@
 
 ## Research Experience
 
+**DeTime and EchoTime**
+
+- I helped design two research tools with colleagues at the University of Birmingham. [DeTime](https://github.com/systems-mechanobiology/DeTime) separates signals into components such as trends and cycles. [EchoTime](https://zipengwu.me/EchoTime/) compares series and shows which features, such as shape or rhythm, account for a match.
+
+**TOMC Memory**
+
+- I contributed to the design of [TOMC Memory](https://github.com/ZipengWu365/TOMC). It helps an assistant resume work by selecting relevant passages from earlier conversations and recalling saved decisions, constraints and unfinished tasks.
+
+**AIRR-GW · Language-Action Time-Series Tokenization for Efficient VLA Policies** · *2026*
+
+- I helped train models and contributed to the visual side of this UK AI Research Resource project. The team studies how to encode language and robot actions as shorter sequences for vision-language-action policies.
+
 **Rice Radar** · *March–April 2026*
 
 - I led product design and development for Chinese people living abroad who want to cook dishes from home. Rice Radar helps them find ingredients locally and choose recipes.
