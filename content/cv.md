@@ -27,6 +27,8 @@
 
 9. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "Gaze Stability Index (GSI): Quantifying the Impact of Image Distortion on Fixation Patterns via Fixation-Event Bootstrap Calibration." *Journal of Imaging Science and Technology*. Accepted on 18 October 2026. SCIE. JCR Q4 (2025, Imaging Science and Photographic Technology).
 
+10. **Jiajun Chen**, Ya Zhang, Hongxin Li, and Menghui Yuan. "Full-Reference Metric Responses to Degradation in Museum Textile and Fashion Images." *Journal of Imaging Science and Technology*, 2026. Accepted.
+
 **Manuscript in revision**
 
 **Jiajun Chen**, Richard Gomer, and Vanissa Wanick. "Making Public WalkUp 3D Printing Work: Coordination Mechanisms for Trustworthy Street Fabrication." *Computer Supported Cooperative Work (CSCW)*. Revision requested.
