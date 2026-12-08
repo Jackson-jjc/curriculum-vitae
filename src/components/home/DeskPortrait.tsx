@@ -50,6 +50,8 @@ export default function DeskPortrait({ alt }: { alt: string }) {
           {paused ? <Play size={14} aria-hidden="true" /> : <Pause size={14} aria-hidden="true" />}
         </button>
       </>}
+      <Image src={`${assets}/desk-motion/scholar-headphones.webp`} priority width={710} height={544}
+        className={styles.headphones} alt="" />
     </div>
   );
 }
