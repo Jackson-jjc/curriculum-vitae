@@ -16,10 +16,12 @@
 }
 .headphones {
   position: absolute;
-  left: calc(100% * 747 / 1536);
-  top: calc(100% * 16 / 1024);
-  width: calc(100% * 355 / 1536);
-  height: auto;
+  left: calc(100% * 800 / 1536);
+  top: calc(100% * 33 / 1024);
+  width: calc(100% * 307 / 1536);
+  height: calc(100% * 259 / 1024);
+  transform-origin: 84% 75%;
+  transform: skew(8deg, 7deg);
   pointer-events: none;
 }
 .literatus { animation: blink 4.2s steps(6, end) -2.6s infinite; }
