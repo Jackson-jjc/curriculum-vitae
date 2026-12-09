@@ -23,7 +23,9 @@ export default function AboutFrontispiece({ zh }: { zh: boolean }) {
     <header className={styles.hero}>
       <div className={styles.intro}>
         <h1 lang="en">Jiajun<br /><em>Chen</em></h1>
-        <p>{zh ? '我在南安普顿大学研究 AI 能怎样帮助博物馆观众理解藏品。' : 'My research at the University of Southampton asks how AI can help museum visitors make sense of collections.'}</p>
+        <p>{zh
+          ? '我是南安普顿大学的人机交互研究者。我结合视觉设计与机器学习开发 AI 工具，也研究人们在实际场景中如何使用它们。'
+          : 'I’m a human–computer interaction researcher at the University of Southampton. I draw on visual design and machine learning to build AI tools and study how people use them.'}</p>
         <a href="#biography"><ArrowDown size={17} aria-hidden="true" />{zh ? '关于我' : 'About me'}</a>
       </div>
       <div className={styles.group}>
