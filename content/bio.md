@@ -1,5 +1,5 @@
-My PhD in computer science at the University of Southampton looks at how generative AI can help museum visitors interpret what they see and share their own stories across languages. When would a visitor actually want that help, and what would museum staff need to offer it?
+I studied information technology in Guilin and visual communication design in Guangzhou before starting my PhD in computer science at the University of Southampton. My master’s included a semester at Edinburgh Napier University.
 
-My background is in information technology and visual communication design. Interviews and design workshops in China and the UK shaped my first two prototypes. One lets visitors explore the motifs in a textile. The other lets people tell stories about the same object in their own languages. The next step is to test the final prototype with visitors at a museum in Southampton.
+My research examines how generative AI can help museum visitors interpret collections and exchange perspectives across cultures. It also looks at when visitors need that help and what it would take for museum staff to provide it.
 
-Textiles also turn up in my work with data and robots. My research on Chaoshan drawnwork traces decorative patterns back to the records that document them. At the Physical AI Hackathon in Hong Kong, our team used a model we trained to transfer craft gestures to a robot arm. In our live demo, the arm clamped cloth for dyeing and stamped it with a woodblock.
+As Enter.pro’s UK Regional Ambassador, I share demos and tutorials with developers and bring their feedback to the product team.
