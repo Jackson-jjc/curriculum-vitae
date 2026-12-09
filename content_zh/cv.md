@@ -36,10 +36,12 @@
 **DeTime 与 EchoTime**
 
 - 我与伯明翰大学的研究伙伴一起参与了两款工具的设计。[DeTime](https://github.com/systems-mechanobiology/DeTime) 将信号分解为趋势、周期等成分。[EchoTime](https://zipengwu.me/EchoTime/) 比较不同序列，并指出它们在哪些时段、形状或节奏上相似。
+- [DeTime ★ 54](https://github.com/systems-mechanobiology/DeTime/stargazers) · [EchoTime ★ 22](https://github.com/ZipengWu365/EchoTime/stargazers) · 两个项目合计 **76 颗 GitHub 星标**（2026 年 12 月 9 日）。
 
 **TOMC Memory**
 
 - 我参与了 [TOMC Memory](https://github.com/ZipengWu365/TOMC) 的设计。助手继续一项工作时，可以从历史对话中提取相关片段，找回之前保存的决定、约束和待办事项。
+- [TOMC Memory ★ 265](https://github.com/ZipengWu365/TOMC/stargazers) · 与 DeTime、EchoTime 三个项目合计 **341 颗 GitHub 星标**（2026 年 12 月 9 日）。
 
 **AIRR-GW · 面向视觉–语言–动作策略的语言与动作时间序列编码** · *2026*
 

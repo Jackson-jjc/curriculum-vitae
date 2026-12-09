@@ -38,10 +38,12 @@
 **DeTime and EchoTime**
 
 - I helped design two research tools with colleagues at the University of Birmingham. [DeTime](https://github.com/systems-mechanobiology/DeTime) separates signals into components such as trends and cycles. [EchoTime](https://zipengwu.me/EchoTime/) compares series and shows which features, such as shape or rhythm, account for a match.
+- [DeTime ★ 54](https://github.com/systems-mechanobiology/DeTime/stargazers) · [EchoTime ★ 22](https://github.com/ZipengWu365/EchoTime/stargazers) · **76 GitHub stars** combined (9 Dec 2026).
 
 **TOMC Memory**
 
 - I contributed to the design of [TOMC Memory](https://github.com/ZipengWu365/TOMC). It helps an assistant resume work by selecting relevant passages from earlier conversations and recalling saved decisions, constraints and unfinished tasks.
+- [TOMC Memory ★ 265](https://github.com/ZipengWu365/TOMC/stargazers) · **341 GitHub stars** across TOMC Memory, DeTime and EchoTime (9 Dec 2026).
 
 **AIRR-GW · Language-Action Time-Series Tokenization for Efficient VLA Policies** · *2026*
 
