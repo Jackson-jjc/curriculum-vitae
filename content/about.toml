@@ -3,11 +3,10 @@ title = "About"
 
 [profile]
 research_interests = [
-  "Human-Computer Interaction",
-  "Responsible AI",
-  "Visual Analytics & FAIR Data",
-  "Digital Cultural Heritage",
-  "Computational Design"
+  "Human–Computer Interaction",
+  "Digital Humanities & Cultural Heritage",
+  "AI Benchmarks & FAIR Data",
+  "Robotics & Motion Transfer"
 ]
 
 [[sections]]

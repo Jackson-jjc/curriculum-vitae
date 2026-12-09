@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { Fragment } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import DeskPortrait from './DeskPortrait';
 import LanguageToggle from '@/components/ui/LanguageToggle';
@@ -8,8 +9,10 @@ import { useLocaleStore } from '@/lib/stores/localeStore';
 import type { I18nRuntimeConfig } from '@/types/i18n';
 import styles from '@/app/cover.module.css';
 
-export default function Cover({ i18n }: { i18n: I18nRuntimeConfig }) {
-  const zh = useLocaleStore(state => state.locale === 'zh');
+export default function Cover({ i18n, researchInterests }: { i18n: I18nRuntimeConfig; researchInterests: Record<string, string[]> }) {
+  const locale = useLocaleStore(state => state.locale);
+  const zh = locale === 'zh';
+  const interests = researchInterests[locale] ?? researchInterests[i18n.defaultLocale] ?? [];
   return (
     <main className={styles.cover}>
       <header className={styles.masthead}>
@@ -33,7 +36,9 @@ export default function Cover({ i18n }: { i18n: I18nRuntimeConfig }) {
       </section>
       <footer className={styles.folio}>
         <span>{zh ? '研究方向' : 'Research interests'}</span>
-        <p>{zh ? '人机交互' : 'Human–computer interaction'} <b>·</b> {zh ? '负责任的人工智能' : 'Responsible AI'} <b>·</b> {zh ? '数字文化遗产' : 'Digital cultural heritage'}</p>
+        <p>{interests.map((interest, index) => (
+          <Fragment key={interest}>{index > 0 && <b aria-hidden="true"> · </b>}{interest}</Fragment>
+        ))}</p>
       </footer>
     </main>
   );

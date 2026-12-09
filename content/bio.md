@@ -1,5 +1,5 @@
-I studied information technology in Guilin and visual communication design in Guangzhou before starting a PhD in computer science at the University of Southampton. During my master’s, I also spent a semester at Edinburgh Napier University.
+My PhD in computer science at the University of Southampton looks at how generative AI can help museum visitors interpret what they see and share their own stories across languages. When would a visitor actually want that help, and what would museum staff need to offer it?
 
-I study how people use data and AI to make sense of cultural material. In my work on Chaoshan drawnwork, I trace visual patterns back to their sources. I also study human–computer interaction and responsible AI, including how youth services might use AI in their day-to-day work.
+My background is in information technology and visual communication design. Interviews and design workshops in China and the UK shaped my first two prototypes. One lets visitors explore the motifs in a textile. The other lets people tell stories about the same object in their own languages. The next step is to test the final prototype with visitors at a museum in Southampton.
 
-As the UK Regional Ambassador for Enter.pro, I share project demos and tutorials with other developers and bring their feedback to the product team.
+Textiles also turn up in my work with data and robots. My research on Chaoshan drawnwork traces decorative patterns back to the records that document them. At the Physical AI Hackathon in Hong Kong, our team used a model we trained to transfer craft gestures to a robot arm. In our live demo, the arm clamped cloth for dyeing and stamped it with a woodblock.
