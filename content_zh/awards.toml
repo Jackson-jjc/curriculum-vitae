@@ -3,6 +3,11 @@ title = "获奖与荣誉"
 description = "我的研究与设计获奖记录，包括 Eurographics 资助我参加 GCH 2026 的奖学金。"
 
 [[items]]
+title = "Google Antigravity 科研计划"
+date = "2026"
+content = "2026 年在南安普顿大学攻读博士期间，我入选了 [Google Antigravity 科研计划](https://antigravity.google/use-cases/science/)，成为获选的 10,000 名科研人员之一，获得六个月的最高使用额度。"
+
+[[items]]
 title = "Eurographics Widening Participation Scholarship"
 subtitle = "Eurographics · GCH 2026 参会奖学金"
 date = "2026"

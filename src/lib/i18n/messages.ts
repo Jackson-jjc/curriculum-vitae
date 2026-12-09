@@ -1,3 +1,5 @@
+import type { PublicationTopicLabels } from '@/lib/publicationTopics';
+
 export interface LocaleMessages {
   common: {
     all: string;
@@ -33,6 +35,7 @@ export interface LocaleMessages {
     viewAll: string;
   };
   publications: {
+    topics: PublicationTopicLabels;
     searchPlaceholder: string;
     filters: string;
     year: string;
@@ -83,6 +86,12 @@ const en: LocaleMessages = {
     viewAll: 'View All',
   },
   publications: {
+    topics: {
+      benchmarks: 'Machine Learning Benchmarks & FAIR Data',
+      'visual-computing': 'Visual Computing & Image Quality',
+      heritage: 'Digital Humanities & Cultural Heritage',
+      other: 'Other publications',
+    },
     searchPlaceholder: 'Search publications...',
     filters: 'Filters',
     year: 'Year',
@@ -133,6 +142,12 @@ const zh: LocaleMessages = {
     viewAll: '查看全部',
   },
   publications: {
+    topics: {
+      benchmarks: '机器学习评测基准与 FAIR 数据',
+      'visual-computing': '视觉计算与图像质量',
+      heritage: '数字人文与文化遗产',
+      other: '其他论文',
+    },
     searchPlaceholder: '搜索论文...',
     filters: '筛选',
     year: '年份',

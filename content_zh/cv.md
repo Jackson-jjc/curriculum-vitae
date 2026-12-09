@@ -2,7 +2,9 @@
 
 ## 教育经历
 
-**南安普顿大学** · 计算机科学博士，*2024–2027*
+**南安普顿大学** · 计算机科学博士，*2024 年至今*
+
+- 2026 年在南安普顿大学攻读博士期间，我入选了 [Google Antigravity 科研计划](https://antigravity.google/use-cases/science/)，成为获选的 10,000 名科研人员之一，获得六个月的最高使用额度。
 
 **仲恺农业工程学院** · 艺术设计硕士，视觉传达设计方向，*2021–2024*
 
@@ -16,36 +18,38 @@
 
 ## 学术论文
 
+### 机器学习评测基准与 FAIR 数据
+
 1. Zipeng Wu, Jiani Wei, Shiqiao Zhou, **Jiajun Chen**, Fabian Spill, and James Andrews. "Time-Series Decomposition as a Standalone Task: A Mechanism-Driven Diagnostic Benchmark." *International Conference on Machine Learning (ICML)*, 2026.
-2. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "SC-TAS: Stability-Constrained Task-Adaptive Saliency for Artifact-Aware Attention Transfer in JPEG-Compressed Images." *The Visual Computer*. 已接收，CGI 2026。SCIE，JCR Q2（2025，软件工程）。
-3. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "[A Provenance-First Framework for Evidence-Linked FAIR Data and Visual Analytics of Chaoshan Drawnwork Heritage](https://doi.org/10.1145/3858626)." *Journal on Computing and Cultural Heritage*. 2026 年 10 月 20 日在线发表，入选 [GCH 2026](https://gch2026.virvig.eu/program/) Visual Heritage Track。 SCIE、AHCI，JCR Q3（2025，计算机科学跨学科应用）。
-4. **Jiajun Chen**, Ya Zhang, and Zhaoyang Chen. "分形技术在潮汕抽纱纹样生成设计中的应用研究（英文）." *印刷与数字媒体技术研究* 2025(05), 179-194. 中文核心。 [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2025.05.017)
-5. **Jiajun Chen**, Xi Zhang, and Jiaen Lai. "TANGO：融合ResNeSt、CLIP 与 LLM的英国斯皮塔菲尔德丝绸的多模态分类与语义生成研究." *印刷与数字媒体技术研究*, 2026. 中文核心，卷期待定。
-6. Hongxin Li, **Jiajun Chen**, Ya Zhang, and Qiang Xiong. "基于K-means聚类与HSV模型的佛山木版年画颜色计算与数字化再现研究（英文）." *印刷与数字媒体技术研究* 2026(02), 31-44. 中文核心。 [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2026.02.004)
-7. **Jiajun Chen**, Shiyan Luo, Ning Wu, Zhaoyang Chen, Hongfei Yang, and Ya Zhang. "A CiteSpace-Based Comparative Analysis of China and International Embroidery Research Hotspots and Frontiers (2010-2022)." *Reviews of Adhesion and Adhesives* 11(2), 57-96, 2023. EI/ESCI indexed. [DOI](https://doi.org/10.47750/raa/11.2.04)
-8. **Jiajun Chen** and Ya Zhang. "A Study of the Fractal Design of Decorative Patterns in Chaoshan Drawnwork: An Illustration of the Julia Set." *Proceedings of the 16th International Symposium on Visual Information Communication and Interaction (VINCI)*, 1-9, 2023. ACM proceedings; EI indexed. [DOI](https://doi.org/10.1145/3615522.3615558)
+2. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "[A Provenance-First Framework for Evidence-Linked FAIR Data and Visual Analytics of Chaoshan Drawnwork Heritage](https://doi.org/10.1145/3858626)." *Journal on Computing and Cultural Heritage*. 2026 年 10 月 20 日在线发表，入选 [GCH 2026](https://gch2026.virvig.eu/program/) Visual Heritage Track。 SCIE、AHCI，JCR Q3（2025，计算机科学跨学科应用）。
 
-9. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "Gaze Stability Index (GSI): Quantifying the Impact of Image Distortion on Fixation Patterns via Fixation-Event Bootstrap Calibration." *Journal of Imaging Science and Technology*. 2026 年 10 月 18 日接收。 SCIE，JCR Q4（2025，成像科学与摄影技术）。
+### 视觉计算与图像质量
 
-**修回中的稿件**
+1. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "SC-TAS: Stability-Constrained Task-Adaptive Saliency for Artifact-Aware Attention Transfer in JPEG-Compressed Images." *The Visual Computer*. 已接收，CGI 2026。SCIE，JCR Q2（2025，软件工程）。
+2. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "Gaze Stability Index (GSI): Quantifying the Impact of Image Distortion on Fixation Patterns via Fixation-Event Bootstrap Calibration." *Journal of Imaging Science and Technology*. 2026 年 10 月 18 日接收。 SCIE，JCR Q4（2025，成像科学与摄影技术）。
+3. **Jiajun Chen**, Ya Zhang, Hongxin Li, and Menghui Yuan. "Full-Reference Metric Responses to Degradation in Museum Textile and Fashion Images." *Journal of Imaging Science and Technology*, 2026. 已录用。
 
-**Jiajun Chen**, Richard Gomer, and Vanissa Wanick. "Making Public WalkUp 3D Printing Work: Coordination Mechanisms for Trustworthy Street Fabrication." *Computer Supported Cooperative Work (CSCW)*. Revision requested.
+### 数字人文与文化遗产
+
+1. **Jiajun Chen**, Xi Zhang, and Jiaen Lai. "TANGO：融合ResNeSt、CLIP 与 LLM的英国斯皮塔菲尔德丝绸的多模态分类与语义生成研究." *印刷与数字媒体技术研究*, 2026. 中文核心，卷期待定。
+2. Hongxin Li, **Jiajun Chen**, Ya Zhang, and Qiang Xiong. "基于K-means聚类与HSV模型的佛山木版年画颜色计算与数字化再现研究（英文）." *印刷与数字媒体技术研究* 2026(02), 31-44. 中文核心。 [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2026.02.004)
+3. **Jiajun Chen**, Ya Zhang, and Zhaoyang Chen. "分形技术在潮汕抽纱纹样生成设计中的应用研究（英文）." *印刷与数字媒体技术研究* 2025(05), 179-194. 中文核心。 [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2025.05.017)
+4. **Jiajun Chen** and Ya Zhang. "A Study of the Fractal Design of Decorative Patterns in Chaoshan Drawnwork: An Illustration of the Julia Set." *Proceedings of the 16th International Symposium on Visual Information Communication and Interaction (VINCI)*, 1-9, 2023. ACM proceedings; EI indexed. [DOI](https://doi.org/10.1145/3615522.3615558)
+5. **Jiajun Chen**, Shiyan Luo, Ning Wu, Zhaoyang Chen, Hongfei Yang, and Ya Zhang. "A CiteSpace-Based Comparative Analysis of China and International Embroidery Research Hotspots and Frontiers (2010-2022)." *Reviews of Adhesion and Adhesives* 11(2), 57-96, 2023. EI/ESCI indexed. [DOI](https://doi.org/10.47750/raa/11.2.04)
 
 ## 研究经历
 
 **DeTime 与 EchoTime**
 
 - 我与伯明翰大学的研究伙伴一起参与了两款工具的设计。[DeTime](https://github.com/systems-mechanobiology/DeTime) 将信号分解为趋势、周期等成分。[EchoTime](https://zipengwu.me/EchoTime/) 比较不同序列，并指出它们在哪些时段、形状或节奏上相似。
-- [DeTime ★ 54](https://github.com/systems-mechanobiology/DeTime/stargazers) · [EchoTime ★ 22](https://github.com/ZipengWu365/EchoTime/stargazers) · 两个项目合计 **76 颗 GitHub 星标**（2026 年 12 月 9 日）。
 
 **TOMC Memory**
 
 - 我参与了 [TOMC Memory](https://github.com/ZipengWu365/TOMC) 的设计。助手继续一项工作时，可以从历史对话中提取相关片段，找回之前保存的决定、约束和待办事项。
-- [TOMC Memory ★ 265](https://github.com/ZipengWu365/TOMC/stargazers) · 与 DeTime、EchoTime 三个项目合计 **341 颗 GitHub 星标**（2026 年 12 月 9 日）。
 
-**AIRR-GW · 面向视觉–语言–动作策略的语言与动作时间序列编码** · *2026*
+**AIRR-GW · 面向视觉–语言–动作策略的语言与动作时间序列编码** · *2026 年至今*
 
-- 我在英国 AI Research Resource 算力项目中协助模型训练并参与视觉方面的工作。团队研究如何将语言和机器人动作编码为更短的序列，供视觉–语言–动作模型使用。
+- 我负责采集机械臂模拟任务中的运动轨迹，用于训练视觉–语言–动作模型。项目研究如何用更少的词元表示连续动作，同时保留完成任务所需的运动细节。UKRI 为团队提供了 Isambard-AI 上的 10,000 个 GPU 小时，估值约 45,000 英镑。
 
 **Rice Radar「中国胃」** · *2026年3月至4月*
 

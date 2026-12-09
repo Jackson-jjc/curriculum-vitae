@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import Link from 'next/link';
 import { Publication } from '@/types/publication';
 import { useMessages } from '@/lib/i18n/useMessages';
+import { groupPublications } from '@/lib/publicationTopics';
 import FormattedBibTeXText from '@/components/publications/FormattedBibTeXText';
 
 interface SelectedPublicationsProps {
@@ -33,7 +34,10 @@ export default function SelectedPublications({ publications, title, enableOnePag
                 </Link>
             </div>
             <div className="space-y-4">
-                {publications.map((pub, index) => (
+                {groupPublications(publications, messages.publications.topics).map(group => (
+                  <section key={group.id} className="space-y-3">
+                    <h3 className="text-lg font-serif font-semibold text-primary">{group.title}</h3>
+                    {group.papers.map((pub, index) => (
                     <motion.div
                         key={pub.id}
                         initial={{ opacity: 0, y: 20 }}
@@ -41,11 +45,11 @@ export default function SelectedPublications({ publications, title, enableOnePag
                         transition={{ duration: 0.4, delay: 0.1 * index }}
                         className="folio-entry bg-neutral-50 dark:bg-neutral-800 p-4 rounded-lg shadow-sm border border-neutral-200 dark:border-[rgba(148,163,184,0.24)] hover:shadow-lg transition-all duration-200 hover:scale-[1.02]"
                     >
-                        <h3 className="font-semibold text-primary mb-2 leading-tight">
+                        <h4 className="font-semibold text-primary mb-2 leading-tight">
                             {pub.doi ? <a href={`https://doi.org/${pub.doi}`} className="hover:underline underline-offset-4">
                                 <FormattedBibTeXText nodes={pub.titleNodes} fallback={pub.title} />
                             </a> : <FormattedBibTeXText nodes={pub.titleNodes} fallback={pub.title} />}
-                        </h3>
+                        </h4>
                         <p className="text-sm text-neutral-600 dark:text-neutral-500 mb-1">
                             {pub.authors.map((author, idx) => (
                                 <span key={idx}>
@@ -68,6 +72,8 @@ export default function SelectedPublications({ publications, title, enableOnePag
                             </p>
                         )}
                     </motion.div>
+                    ))}
+                  </section>
                 ))}
             </div>
         </motion.section>

@@ -3,6 +3,11 @@ title = "Awards & Honours"
 description = "Scholarships and awards for my work in computing and design, including support from Eurographics to attend GCH 2026."
 
 [[items]]
+title = "Google Antigravity for science"
+date = "2026"
+content = "During my PhD at Southampton, I was selected in 2026 as one of 10,000 researchers to receive six months of access to the highest usage tier of [Google Antigravity for science](https://antigravity.google/use-cases/science/)."
+
+[[items]]
 title = "Eurographics Widening Participation Scholarship"
 subtitle = "Eurographics · GCH 2026"
 date = "2026"

@@ -52,6 +52,7 @@ export interface Publication {
   preview?: string;
   summary?: string;
   researchArea: ResearchArea;
+  topic?: string;
   description?: string;
 }
 

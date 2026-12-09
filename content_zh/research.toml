@@ -33,13 +33,13 @@ subtitle = "AI 助手的上下文与任务记忆"
 content = """
 我参与了 [TOMC Memory](https://github.com/ZipengWu365/TOMC) 的设计。助手继续一项工作时，可以从历史对话中提取相关片段，找回之前保存的决定、约束和待办事项。
 
-[TOMC Memory ★ 265](https://github.com/ZipengWu365/TOMC/stargazers) · 与 DeTime、EchoTime 三个项目合计 **341 颗 GitHub 星标**（2026 年 12 月 9 日）。"""
+[TOMC Memory ★ 265](https://github.com/ZipengWu365/TOMC/stargazers)（2026 年 12 月 9 日）。"""
 
 [[items]]
-title = "AIRR-GW"
+title = "AIRR Gateway (AIRR-GW)"
 subtitle = "面向视觉–语言–动作策略的语言与动作时间序列编码"
-content = "我在英国 AI Research Resource 算力项目中协助模型训练并参与视觉方面的工作。团队研究如何将语言和机器人动作编码为更短的序列，供视觉–语言–动作模型使用。"
-date = "2026"
+content = "我负责采集机械臂模拟任务中的运动轨迹，用于训练视觉–语言–动作模型。项目研究如何用更少的词元表示连续动作，同时保留完成任务所需的运动细节。UKRI 为团队提供了 Isambard-AI 上的 10,000 个 GPU 小时，估值约 45,000 英镑。"
+date = "2026 年至今"
 
 [[items]]
 title = "Rice Radar「中国胃」"

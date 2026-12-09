@@ -38,13 +38,13 @@ subtitle = "Context and task memory for AI assistants"
 content = """
 I contributed to the design of [TOMC Memory](https://github.com/ZipengWu365/TOMC). It helps an assistant resume work by selecting relevant passages from earlier conversations and recalling saved decisions, constraints and unfinished tasks.
 
-[TOMC Memory ★ 265](https://github.com/ZipengWu365/TOMC/stargazers) · **341 GitHub stars** across TOMC Memory, DeTime and EchoTime (9 Dec 2026)."""
+[TOMC Memory ★ 265](https://github.com/ZipengWu365/TOMC/stargazers) (9 Dec 2026)."""
 
 [[items]]
-title = "AIRR-GW"
+title = "AIRR Gateway (AIRR-GW)"
 subtitle = "Language-Action Time-Series Tokenization for Efficient VLA Policies"
-content = "I helped train models and contributed to the visual side of this UK AI Research Resource project. The team studies how to encode language and robot actions as shorter sequences for vision-language-action policies."
-date = "2026"
+content = "I collected trajectories from simulated robotic arm tasks for training vision–language–action models. The project studies how to represent continuous movements with fewer tokens while retaining the details needed to perform each task. UKRI awarded the team 10,000 GPU-hours on Isambard-AI, valued at approximately £45,000."
+date = "2026–present"
 
 [[items]]
 title = "Rice Radar"

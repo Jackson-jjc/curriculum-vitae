@@ -1,5 +1,3 @@
 I am a PhD researcher in Computer Science at the University of Southampton, with a background across information technology and visual communication design. I specialize in using Research through Design, Speculative Design, and Technology Probes together with empirical machine learning, AI evaluation and benchmarking, and knowledge representation to study how AI interacts with people and real institutions.
 
 In my PhD, I use museums as a real-world testbed to investigate when generative AI genuinely helps people explore cultural collections across languages, and when non-AI tools and human judgment are better suited. Alongside my publications in time-series benchmarks (ICML 2026) and FAIR heritage data (ACM JOCCH 2026), I have developed diverse projects across robotics, visual computing, interaction design, and open-source AI tooling, always aiming for systems that stay verifiable, useful, and human.
-
-[DeTime ★ 54](https://github.com/systems-mechanobiology/DeTime/stargazers) · [EchoTime ★ 22](https://github.com/ZipengWu365/EchoTime/stargazers) · [TOMC Memory ★ 265](https://github.com/ZipengWu365/TOMC/stargazers) · **341 GitHub stars** in total (9 Dec 2026).

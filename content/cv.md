@@ -2,7 +2,9 @@
 
 ## Education
 
-**University of Southampton** - PhD in Computer Science, *2024-2027*
+**University of Southampton** - PhD in Computer Science, *2024–present*
+
+- During my PhD at Southampton, I was selected in 2026 as one of 10,000 researchers to receive six months of access to the highest usage tier of [Google Antigravity for science](https://antigravity.google/use-cases/science/).
 
 **Zhongkai University of Agriculture and Engineering** - Master of Art and Design, Visual Communication Design, *2021-2024*
 
@@ -16,38 +18,38 @@
 
 ## Publications
 
+### Machine Learning Benchmarks & FAIR Data
+
 1. Zipeng Wu, Jiani Wei, Shiqiao Zhou, **Jiajun Chen**, Fabian Spill, and James Andrews. "Time-Series Decomposition as a Standalone Task: A Mechanism-Driven Diagnostic Benchmark." *International Conference on Machine Learning (ICML)*, 2026.
-2. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "SC-TAS: Stability-Constrained Task-Adaptive Saliency for Artifact-Aware Attention Transfer in JPEG-Compressed Images." *The Visual Computer*. Accepted. CGI 2026. SCIE. JCR Q2 (2025, Software Engineering).
-3. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "[A Provenance-First Framework for Evidence-Linked FAIR Data and Visual Analytics of Chaoshan Drawnwork Heritage](https://doi.org/10.1145/3858626)." *Journal on Computing and Cultural Heritage*. Published online on 20 October 2026 (Just Accepted). Selected for the Visual Heritage Track at [GCH 2026](https://gch2026.virvig.eu/program/). SCIE and AHCI. JCR Q3 (2025, Computer Science, Interdisciplinary Applications).
-4. **Jiajun Chen**, Ya Zhang, and Zhaoyang Chen. "分形技术在潮汕抽纱纹样生成设计中的应用研究（英文）." *印刷与数字媒体技术研究* 2025(05), 179-194. Chinese Core Journal. [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2025.05.017)
-5. **Jiajun Chen**, Xi Zhang, and Jiaen Lai. "TANGO：融合ResNeSt、CLIP 与 LLM的英国斯皮塔菲尔德丝绸的多模态分类与语义生成研究." *印刷与数字媒体技术研究*, 2026. Chinese Core Journal; publication details forthcoming.
-6. Hongxin Li, **Jiajun Chen**, Ya Zhang, and Qiang Xiong. "基于K-means聚类与HSV模型的佛山木版年画颜色计算与数字化再现研究（英文）." *印刷与数字媒体技术研究* 2026(02), 31-44. Chinese Core Journal. [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2026.02.004)
-7. **Jiajun Chen**, Shiyan Luo, Ning Wu, Zhaoyang Chen, Hongfei Yang, and Ya Zhang. "A CiteSpace-Based Comparative Analysis of China and International Embroidery Research Hotspots and Frontiers (2010-2022)." *Reviews of Adhesion and Adhesives* 11(2), 57-96, 2023. EI/ESCI indexed. [DOI](https://doi.org/10.47750/raa/11.2.04)
-8. **Jiajun Chen** and Ya Zhang. "A Study of the Fractal Design of Decorative Patterns in Chaoshan Drawnwork: An Illustration of the Julia Set." *Proceedings of the 16th International Symposium on Visual Information Communication and Interaction (VINCI)*, 1-9, 2023. ACM proceedings; EI indexed. [DOI](https://doi.org/10.1145/3615522.3615558)
+2. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "[A Provenance-First Framework for Evidence-Linked FAIR Data and Visual Analytics of Chaoshan Drawnwork Heritage](https://doi.org/10.1145/3858626)." *Journal on Computing and Cultural Heritage*. Published online on 20 October 2026 (Just Accepted). Selected for the Visual Heritage Track at [GCH 2026](https://gch2026.virvig.eu/program/). SCIE and AHCI. JCR Q3 (2025, Computer Science, Interdisciplinary Applications).
 
-9. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "Gaze Stability Index (GSI): Quantifying the Impact of Image Distortion on Fixation Patterns via Fixation-Event Bootstrap Calibration." *Journal of Imaging Science and Technology*. Accepted on 18 October 2026. SCIE. JCR Q4 (2025, Imaging Science and Photographic Technology).
+### Visual Computing & Image Quality
 
-10. **Jiajun Chen**, Ya Zhang, Hongxin Li, and Menghui Yuan. "Full-Reference Metric Responses to Degradation in Museum Textile and Fashion Images." *Journal of Imaging Science and Technology*, 2026. Accepted.
+1. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "SC-TAS: Stability-Constrained Task-Adaptive Saliency for Artifact-Aware Attention Transfer in JPEG-Compressed Images." *The Visual Computer*. Accepted. CGI 2026. SCIE. JCR Q2 (2025, Software Engineering).
+2. **Jiajun Chen**, Ya Zhang, and Hongxin Li. "Gaze Stability Index (GSI): Quantifying the Impact of Image Distortion on Fixation Patterns via Fixation-Event Bootstrap Calibration." *Journal of Imaging Science and Technology*. Accepted on 18 October 2026. SCIE. JCR Q4 (2025, Imaging Science and Photographic Technology).
+3. **Jiajun Chen**, Ya Zhang, Hongxin Li, and Menghui Yuan. "Full-Reference Metric Responses to Degradation in Museum Textile and Fashion Images." *Journal of Imaging Science and Technology*, 2026. Accepted.
 
-**Manuscript in revision**
+### Digital Humanities & Cultural Heritage
 
-**Jiajun Chen**, Richard Gomer, and Vanissa Wanick. "Making Public WalkUp 3D Printing Work: Coordination Mechanisms for Trustworthy Street Fabrication." *Computer Supported Cooperative Work (CSCW)*. Revision requested.
+1. **Jiajun Chen**, Xi Zhang, and Jiaen Lai. "TANGO：融合ResNeSt、CLIP 与 LLM的英国斯皮塔菲尔德丝绸的多模态分类与语义生成研究." *印刷与数字媒体技术研究*, 2026. Chinese Core Journal; publication details forthcoming.
+2. Hongxin Li, **Jiajun Chen**, Ya Zhang, and Qiang Xiong. "基于K-means聚类与HSV模型的佛山木版年画颜色计算与数字化再现研究（英文）." *印刷与数字媒体技术研究* 2026(02), 31-44. Chinese Core Journal. [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2026.02.004)
+3. **Jiajun Chen**, Ya Zhang, and Zhaoyang Chen. "分形技术在潮汕抽纱纹样生成设计中的应用研究（英文）." *印刷与数字媒体技术研究* 2025(05), 179-194. Chinese Core Journal. [DOI](https://doi.org/10.19370/j.cnki.cn10-1886/ts.2025.05.017)
+4. **Jiajun Chen** and Ya Zhang. "A Study of the Fractal Design of Decorative Patterns in Chaoshan Drawnwork: An Illustration of the Julia Set." *Proceedings of the 16th International Symposium on Visual Information Communication and Interaction (VINCI)*, 1-9, 2023. ACM proceedings; EI indexed. [DOI](https://doi.org/10.1145/3615522.3615558)
+5. **Jiajun Chen**, Shiyan Luo, Ning Wu, Zhaoyang Chen, Hongfei Yang, and Ya Zhang. "A CiteSpace-Based Comparative Analysis of China and International Embroidery Research Hotspots and Frontiers (2010-2022)." *Reviews of Adhesion and Adhesives* 11(2), 57-96, 2023. EI/ESCI indexed. [DOI](https://doi.org/10.47750/raa/11.2.04)
 
 ## Research Experience
 
 **DeTime and EchoTime**
 
 - I helped design two research tools with colleagues at the University of Birmingham. [DeTime](https://github.com/systems-mechanobiology/DeTime) separates signals into components such as trends and cycles. [EchoTime](https://zipengwu.me/EchoTime/) compares series and shows which features, such as shape or rhythm, account for a match.
-- [DeTime ★ 54](https://github.com/systems-mechanobiology/DeTime/stargazers) · [EchoTime ★ 22](https://github.com/ZipengWu365/EchoTime/stargazers) · **76 GitHub stars** combined (9 Dec 2026).
 
 **TOMC Memory**
 
 - I contributed to the design of [TOMC Memory](https://github.com/ZipengWu365/TOMC). It helps an assistant resume work by selecting relevant passages from earlier conversations and recalling saved decisions, constraints and unfinished tasks.
-- [TOMC Memory ★ 265](https://github.com/ZipengWu365/TOMC/stargazers) · **341 GitHub stars** across TOMC Memory, DeTime and EchoTime (9 Dec 2026).
 
-**AIRR-GW · Language-Action Time-Series Tokenization for Efficient VLA Policies** · *2026*
+**AIRR-GW · Language-Action Time-Series Tokenization for Efficient VLA Policies** · *2026–present*
 
-- I helped train models and contributed to the visual side of this UK AI Research Resource project. The team studies how to encode language and robot actions as shorter sequences for vision-language-action policies.
+- I collected trajectories from simulated robotic arm tasks for training vision–language–action models. The project studies how to represent continuous movements with fewer tokens while retaining the details needed to perform each task. UKRI awarded the team 10,000 GPU-hours on Isambard-AI, valued at approximately £45,000.
 
 **Rice Radar** · *March–April 2026*
 

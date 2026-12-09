@@ -15,6 +15,7 @@ import { Publication } from '@/types/publication';
 import { PublicationPageConfig } from '@/types/page';
 import { cn } from '@/lib/utils';
 import { useMessages } from '@/lib/i18n/useMessages';
+import { groupPublications } from '@/lib/publicationTopics';
 import FormattedBibTeXText from './FormattedBibTeXText';
 
 interface PublicationsListProps {
@@ -59,6 +60,7 @@ export default function PublicationsList({ config, publications, embedded = fals
             return matchesSearch && matchesYear && matchesType;
         });
     }, [publications, searchQuery, selectedYear, selectedType]);
+    const groups = groupPublications(filteredPublications, messages.publications.topics);
 
     return (
         <motion.div
@@ -185,14 +187,25 @@ export default function PublicationsList({ config, publications, embedded = fals
                 </AnimatePresence>
             </div>
 
-            {/* Publications Grid */}
+            {groups.length > 1 && (
+                <nav aria-label={config.title} className="mb-8 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                    {groups.map(group => (
+                        <a key={group.id} href={`#papers-${group.id}`} className="text-accent underline underline-offset-4">
+                            {group.title} ({group.papers.length})
+                        </a>
+                    ))}
+                </nav>
+            )}
             <div className="space-y-6">
                 {filteredPublications.length === 0 ? (
                     <div className="text-center py-12 text-neutral-500">
                         {messages.publications.noResults}
                     </div>
                 ) : (
-                    filteredPublications.map((pub, index) => (
+                    groups.map(group => (
+                      <section key={group.id} id={`papers-${group.id}`} className="scroll-mt-24 space-y-4">
+                        <h2 className="text-2xl font-serif font-semibold text-primary">{group.title}</h2>
+                        {group.papers.map((pub, index) => (
                         <motion.div
                             key={pub.id}
                             initial={{ opacity: 0, y: 20 }}
@@ -337,6 +350,8 @@ export default function PublicationsList({ config, publications, embedded = fals
                                 </div>
                             </div>
                         </motion.div>
+                        ))}
+                      </section>
                     ))
                 )}
             </div>

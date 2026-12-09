@@ -59,6 +59,7 @@
 .cv-prose ul { list-style: disc; } .cv-prose ol { list-style: decimal; }
 .cv-prose li::marker { color: var(--accent); }
 .cv-prose strong { font-weight: 600; }
+.cv-prose h3 { margin: 1.5em 0 .6em; font-size: 1.15em; font-weight: 600; }
 .cv-prose a { color: var(--accent); }
 .cv-prose a[href$=".docx"] { display: inline-flex; align-items: center; gap: 10px; background: var(--primary); color: var(--background); padding: 9px 17px; border-radius: 40px; font-size: 14px; }
 .academic footer { color: var(--ink-soft); background: var(--background); border-color: var(--rule); }
