@@ -5,16 +5,19 @@ description = "I studied information technology in Guilin and visual communicati
 [[items]]
 title = "PhD in Computer Science"
 subtitle = "University of Southampton"
-date = "2024–present"
-content = "During my PhD at Southampton, I was selected in 2026 as one of 10,000 researchers to receive six months of access to the highest usage tier of [Google Antigravity for science](https://antigravity.google/use-cases/science/)."
+date = "Sep 2024–present"
+content = """
+Interviews and design workshops in China and the UK informed two prototypes. One lets museum visitors arrange textile motifs, and the other lets them share stories about an object across languages. A field study at a museum in Southampton is planned for the final prototype.
+
+During my PhD at Southampton, I was selected in 2026 as one of 10,000 researchers to receive six months of access to the highest usage tier of [Google Antigravity for science](https://antigravity.google/use-cases/science/). This access supports my work on benchmarks grounded in the humanities and social sciences for evaluating where AI is useful in practice."""
 tags = ["Computer Science"]
 
 [[items]]
 title = "Master of Art and Design"
 subtitle = "Zhongkai University of Agriculture and Engineering"
-date = "2021-2024"
-content = "Visual Communication Design. Recipient of the National Scholarship."
-tags = ["Visual Communication Design", "National Scholarship"]
+date = "Sep 2021–Jun 2024"
+content = "Specialised in visual communication design."
+tags = ["Visual Communication Design"]
 
 [[items]]
 title = "School of Arts and Creative Industries"
@@ -26,6 +29,6 @@ tags = ["Full Scholarship"]
 [[items]]
 title = "Bachelor of Engineering"
 subtitle = "Guilin University of Electronic Technology"
-date = "2016-2020"
+date = "Sep 2016–Jun 2020"
 content = "Information Technology."
 tags = ["Information Technology"]

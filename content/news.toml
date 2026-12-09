@@ -40,4 +40,4 @@ content = "Received the Physical AI Hackathon Best Creative Award."
 
 [[news]]
 date = "2026"
-content = "The Visual Computer accepted our paper on attention transfer in compressed images."
+content = "The Visual Computer published our SC-TAS paper on attention transfer in JPEG-compressed images (volume 42, article 482)."

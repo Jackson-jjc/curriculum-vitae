@@ -43,19 +43,32 @@ subtitle = "Physical AI Hackathon"
 date = "2026"
 
 [[items]]
+title = "UKRI Isambard-AI 算力资助"
+subtitle = "AIRR Gateway"
+date = "2026"
+content = "团队获得 10,000 个 GPU 小时，估值约为 45,000 英镑。"
+
+[[items]]
 title = "铜奖"
 subtitle = "中国之星设计奖"
 date = "2025"
 
 [[items]]
-title = "一等奖"
-subtitle = "RoboCom 机器人开发者大赛（CAIA）"
-date = "2023"
+title = "全球二等奖、三等奖"
+subtitle = "时报金犊奖 · 开放创作赛"
+date = "2025"
+content = "《经纬新编：抽纱分形绣谱》获全球二等奖，《佛山木版年画品牌设计》获全球三等奖。"
 
 [[items]]
-title = "国家奖学金"
-subtitle = "仲恺农业工程学院"
-date = "2023"
+title = "优秀奖"
+subtitle = "第十届广东省非物质文化遗产创意设计大赛"
+date = "2025"
+content = "获奖作品为《纱以生花·抽纱分形绣谱》。"
+
+[[items]]
+title = "银奖"
+subtitle = "IBM SkillsBuild 创新挑战赛"
+date = "2025"
 
 [[items]]
 title = "最佳艺术论文奖"
@@ -63,41 +76,6 @@ subtitle = "VINCI 2023"
 date = "2023"
 
 [[items]]
-title = "广东省特等奖"
-subtitle = "挑战杯"
+title = "全额交流奖学金"
+subtitle = "爱丁堡龙比亚大学 · 艺术与创意产业学院"
 date = "2023"
-
-[[items]]
-title = "咏创杯一等奖"
-subtitle = "全国高校创意设计作品展"
-date = "2023"
-
-[[items]]
-title = "银奖"
-subtitle = "香港当代大学生设计比赛"
-date = "2023"
-
-[[items]]
-title = "优秀论文一等奖、二等奖"
-subtitle = "第九届东方设计论坛"
-date = "2023"
-
-[[items]]
-title = "二等奖"
-subtitle = "RoboCom 机器人开发者大赛"
-date = "2022"
-
-[[items]]
-title = "三等奖"
-subtitle = "广东省大学生计算机设计比赛"
-date = "2022"
-
-[[items]]
-title = "优秀研究生干部"
-subtitle = "仲恺农业工程学院"
-date = "2022"
-
-[[items]]
-title = "研究生一等奖学金"
-subtitle = "仲恺农业工程学院"
-date = "2021-2023"

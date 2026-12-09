@@ -3,6 +3,7 @@ import type { BibTeXInlineNode } from '@/types/publication';
 interface FormattedBibTeXTextProps {
   nodes?: BibTeXInlineNode[];
   fallback: string;
+  href?: string;
 }
 
 function renderNodes(nodes: BibTeXInlineNode[], keyPrefix = 'node'): React.ReactNode {
@@ -39,10 +40,7 @@ function renderNodes(nodes: BibTeXInlineNode[], keyPrefix = 'node'): React.React
   });
 }
 
-export default function FormattedBibTeXText({ nodes, fallback }: FormattedBibTeXTextProps) {
-  if (!nodes || nodes.length === 0) {
-    return <>{fallback}</>;
-  }
-
-  return <>{renderNodes(nodes)}</>;
+export default function FormattedBibTeXText({ nodes, fallback, href }: FormattedBibTeXTextProps) {
+  const text = nodes?.length ? renderNodes(nodes) : fallback;
+  return href ? <a href={href} className="hover:underline underline-offset-4">{text}</a> : <>{text}</>;
 }

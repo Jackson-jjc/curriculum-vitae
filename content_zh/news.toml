@@ -36,4 +36,8 @@ content = "获 Physical AI Hackathon 最佳创意奖。"
 
 [[news]]
 date = "2026"
-content = "图像处理研究获 The Visual Computer 录用。"
+content = "图像处理论文 SC-TAS 已发表于 The Visual Computer 第 42 卷，文章号 482。"
+
+[[news]]
+date = "2026"
+content = "Journal of Imaging Science and Technology 已录用我们的论文 Full-Reference Metric Responses to Degradation in Museum Textile and Fashion Images，研究全参考图像质量指标对博物馆纺织品和服饰图像退化的响应。"

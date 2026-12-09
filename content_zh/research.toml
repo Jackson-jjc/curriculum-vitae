@@ -3,10 +3,16 @@ title = "研究与项目"
 description = "我参与的项目涉及机器人、青年服务、在线教育、服装供应链和潮汕传统工艺。"
 
 [[items]]
+title = "博物馆观众与生成式 AI"
+subtitle = "南安普顿大学博士课题"
+date = "2024 年 9 月至今"
+content = "我的博士研究关注观众如何理解藏品、跨语言交流故事，以及博物馆在什么条件下适合使用 AI。中英两地的访谈和设计工作坊形成了两个原型，分别用于探索纺织纹样和交流同一藏品的故事。最终原型计划在南安普顿的一家博物馆开展实地测试。"
+
+[[items]]
 title = "Physical AI Hackathon"
 subtitle = "最佳创意奖"
 date = "2026"
-content = "我们开发了一套 AI 架构，把人或动物的动作转换为不同机器人能够执行的指令。演示中，我们让机械臂完成了夹染和木版印花。"
+content = "在香港 Physical AI Hackathon，我与机器人团队把纺织手工艺动作做成现场演示。我展示了如何用团队自行训练的动作迁移模型，将人或动物的动作映射到机械臂，并现场完成夹染和木版印花。项目获最佳创意奖。"
 tags = ["物理人工智能", "机器人", "动作迁移", "传统工艺", "扎染"]
 images = [
   "/projects/physical-ai-robot.jpg",
@@ -23,23 +29,31 @@ image_alts = [
 title = "DeTime 与 EchoTime"
 subtitle = "时间序列基础设施"
 content = """
-我与伯明翰大学的研究伙伴一起参与了两款工具的设计。[DeTime](https://github.com/systems-mechanobiology/DeTime) 将信号分解为趋势、周期等成分。[EchoTime](https://zipengwu.me/EchoTime/) 比较不同序列，并指出它们在哪些时段、形状或节奏上相似。
+我与伯明翰大学的同事共同设计了 [DeTime](https://github.com/systems-mechanobiology/DeTime) 和 [EchoTime](https://zipengwu.me/EchoTime/)。我复现实验，编写代码示例和可视化教程，演示怎样用 DeTime 分离趋势和周期，以及怎样用 EchoTime 找出两段时间序列相似的原因。
 
 [DeTime ★ 54](https://github.com/systems-mechanobiology/DeTime/stargazers) · [EchoTime ★ 22](https://github.com/ZipengWu365/EchoTime/stargazers) · 两个项目合计 **76 颗 GitHub 星标**（2026 年 12 月 9 日）。"""
+date = "2025 年 12 月至今"
 
 [[items]]
 title = "TOMC Memory"
 subtitle = "AI 助手的上下文与任务记忆"
 content = """
-我参与了 [TOMC Memory](https://github.com/ZipengWu365/TOMC) 的设计。助手继续一项工作时，可以从历史对话中提取相关片段，找回之前保存的决定、约束和待办事项。
+我用实际任务测试 [TOMC Memory](https://github.com/ZipengWu365/TOMC)，检查 AI 助手能否找回之前的决定和约束，并接着完成未做完的工作。我也负责视觉素材设计，并在社交平台推广这款开源工具。
 
 [TOMC Memory ★ 265](https://github.com/ZipengWu365/TOMC/stargazers)（2026 年 12 月 9 日）。"""
+date = "2026"
 
 [[items]]
 title = "AIRR Gateway (AIRR-GW)"
 subtitle = "面向视觉–语言–动作策略的语言与动作时间序列编码"
 content = "我负责采集机械臂模拟任务中的运动轨迹，用于训练视觉–语言–动作模型。项目研究如何用更少的词元表示连续动作，同时保留完成任务所需的运动细节。UKRI 为团队提供了 Isambard-AI 上的 10,000 个 GPU 小时，估值约 45,000 英镑。"
 date = "2026 年至今"
+
+[[items]]
+title = "南安普顿市集公共 3D 打印服务"
+subtitle = "公共部署与服务设计"
+date = "2025 年 10 月至今"
+content = "我与南安普顿市政府及当地合作伙伴在市中心的市集部署了现场 3D 打印服务，由我负责项目和服务设计。三次市集共服务 70 余人次，处理 30 余笔打印订单。我设计了排队与取件流程，让访客订制姓名牌后可以继续逛市集，打印完成再回来领取。"
 
 [[items]]
 title = "Rice Radar「中国胃」"
@@ -51,26 +65,50 @@ content = "我负责产品设计与开发，围绕海外华人做家乡菜时遇
 title = "Youth Options 青年服务 AI 策略项目"
 subtitle = "数据分析与负责任的 AI 应用"
 date = "2026年2月至3月"
-content = "我分析了机构数据，评估团队在青年服务中的实际需求，并和团队一起梳理服务交付、青年参与及内部运营中可以尝试使用 AI 的环节与风险。"
+content = "我撰写了这家青年公益机构 AI 策略中的数据部分，将转介记录、出勤情况和跟进任务串成一套工作流程。我还提出用 AI 从咨询中提取信息、起草交接记录，再由工作人员核对。"
 tags = ["负责任的人工智能", "数据分析", "策略"]
 
 [[items]]
 title = "IBM SkillsBuild 创新挑战赛"
 subtitle = "银奖"
 date = "2025年3月至4月"
-content = "我从学习者的角度做了 SWOT 分析，考察课程设置、使用体验和学生参与的机会，并提出一份五年计划，涵盖 AI、编程和其他数字技能课程。"
+content = "我以初学者身份评估 IBM SkillsBuild，记录了注册流程和切换至 IBM Cloud 时打断实操练习的环节。团队跟踪了 10 名学生的课程完成时间，并提出改进学习指引和学习路径的五年计划，项目获银奖。"
 tags = ["用户研究", "数字教育", "策略"]
 
 [[items]]
 title = "可持续时尚与公平贸易供应链研究"
-subtitle = "核心成员"
+subtitle = "高校采购与供应商评估"
 date = "2025年2月至3月"
-content = "我参与市场调研、竞品和产品分析，以及供应商评估。我们以英国罗素集团高校为研究对象，提出公平贸易服装供应链的评价方案。研究报告和汇报获得了校方与服装供应商的认可。"
+content = "我为 SUstainable 和 Fairtrade 比较了服装供应商、校园商品价格和高校采购政策，提出合作伙伴评估标准，并向高校和供应商汇报结果。团队从 20 所英国高校中筛选出 10 所潜在合作院校。"
 tags = ["可持续发展", "市场研究", "供应链"]
 
 [[items]]
 title = "潮汕刺绣与抽纱的文化生态研究"
 subtitle = "项目负责人 · 广东省科技创新战略专项资金（pdjh2023b0268）"
 date = "2023-2025"
-content = "我研究潮汕刺绣与抽纱工艺同当地民俗、环境和社会生活的关系，并结合计算机科学和图形学方法，探讨传统工艺怎样延续。"
+content = "我主持了广东省科技创新战略专项资金项目（pdjh2023b0268），研究潮汕抽纱的针法、纹样及使用场景如何体现地方习俗。在 VINCI 2023 发表的相关研究中，我用 Julia 集生成了 16 款体现抽纱对称特征的装饰纹样。"
 tags = ["项目主持", "数字文化遗产", "计算设计"]
+
+[[items]]
+title = "广绣工艺融入大学美育及创新设计研究"
+subtitle = "项目编号 KJCX2023035"
+date = "2023–2024"
+content = "我研究如何将广绣针法和纹样转化为高校美育课程中的设计练习。"
+
+[[items]]
+title = "17–19 世纪织绣文化中的中西交流研究"
+subtitle = "项目编号 23JDTCA097"
+date = "2023–2025"
+content = "我对照中西织绣实物的针法、构图和装饰题材，研究工匠如何以本地技法改绘流传到不同地区的纹样。"
+
+[[items]]
+title = "清代外销织绣的文化交流研究"
+subtitle = "项目编号 2023WHLY1025"
+date = "2023–2025"
+content = "我从清代外销织绣的贸易与流通入手，研究中国装饰纹样如何进入海外日常生活，以及人们如何在当地理解这些纹样。"
+
+[[items]]
+title = "中日刺绣艺术及其美学思想比较研究"
+subtitle = "项目编号 18YJZ760083"
+date = "2018–2022"
+content = "我比较中日刺绣的针法、构图、色彩与材料，并参与结题论文写作。"

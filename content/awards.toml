@@ -35,7 +35,7 @@ image_aspect = "portrait"
 title = "Second Prize, WaytoAGI × Enter.pro OPC Programme"
 subtitle = "Rice Radar"
 date = "2026"
-content = "I received second prize for Rice Radar. WaytoAGI lists the project under its Chinese name, 中国胃地图. [Winning projects on WaytoAGI](https://www.waytoagi.com/partnership/#:~:text=OPC%E5%88%9B%E9%80%A0%E8%90%A5)"
+content = "Rice Radar, a cooking tool I designed for Chinese people living abroad, received second prize. [Winning projects on WaytoAGI](https://www.waytoagi.com/partnership/#:~:text=OPC%E5%88%9B%E9%80%A0%E8%90%A5)"
 
 [[items]]
 title = "Best Creative Award"
@@ -43,19 +43,32 @@ subtitle = "Physical AI Hackathon"
 date = "2026"
 
 [[items]]
+title = "UKRI Isambard-AI Compute Allocation"
+subtitle = "AIRR Gateway"
+date = "2026"
+content = "Our team received 10,000 GPU-hours, valued at approximately £45,000."
+
+[[items]]
 title = "Bronze Award"
 subtitle = "China Star Design Award"
 date = "2025"
 
 [[items]]
-title = "First Prize"
-subtitle = "RoboCom Robotics Developer Competition (CAIA)"
-date = "2023"
+title = "Global Second and Third Prizes"
+subtitle = "Times Young Creative Awards · Open Creation"
+date = "2025"
+content = "The fractal drawnwork design won second prize and the Foshan woodblock New Year print branding project won third prize."
 
 [[items]]
-title = "National Scholarship"
-subtitle = "Zhongkai University of Agriculture and Engineering"
-date = "2023"
+title = "Excellence Award"
+subtitle = "Guangdong Intangible Cultural Heritage Creative Design Competition"
+date = "2025"
+content = "Recognised for a fractal pattern design based on drawnwork embroidery."
+
+[[items]]
+title = "Silver Award"
+subtitle = "IBM SkillsBuild Innovation Challenge"
+date = "2025"
 
 [[items]]
 title = "Best Art Paper"
@@ -63,41 +76,6 @@ subtitle = "VINCI 2023"
 date = "2023"
 
 [[items]]
-title = "Guangdong Province Special Prize"
-subtitle = "Challenge Cup"
+title = "Full Exchange Scholarship"
+subtitle = "Edinburgh Napier University · School of Arts and Creative Industries"
 date = "2023"
-
-[[items]]
-title = "First Prize - Yongchuang Cup"
-subtitle = "National University Creative Design Works Exhibition"
-date = "2023"
-
-[[items]]
-title = "Silver Award"
-subtitle = "Hong Kong Contemporary Student Design"
-date = "2023"
-
-[[items]]
-title = "First Prize and Second Prize for Excellent Papers"
-subtitle = "Ninth Oriental Design Forum"
-date = "2023"
-
-[[items]]
-title = "Second Prize"
-subtitle = "RoboCom Robotics Developer Competition"
-date = "2022"
-
-[[items]]
-title = "Third Prize"
-subtitle = "Student Computer Design Competition at Guangdong University"
-date = "2022"
-
-[[items]]
-title = "Outstanding Graduate Student Officer"
-subtitle = "Zhongkai University of Agriculture and Engineering"
-date = "2022"
-
-[[items]]
-title = "First-Class Scholarship for Graduate Students"
-subtitle = "Zhongkai University of Agriculture and Engineering"
-date = "2021-2023"

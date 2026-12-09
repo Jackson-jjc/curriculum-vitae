@@ -3,10 +3,16 @@ title = "Research & Projects"
 description = "My projects range from teaching a robot arm to dye cloth to studying how youth services can use AI."
 
 [[items]]
+title = "Generative AI for Museum Visitors"
+subtitle = "Doctoral research · University of Southampton"
+date = "Sep 2024–present"
+content = "My doctoral research examines how visitors interpret collections and share stories across languages, and when museums can support AI in practice. Interviews and design workshops in China and the UK shaped two prototypes, one for exploring textile motifs and another for exchanging stories about the same object. Field testing of the final prototype is planned at a museum in Southampton."
+
+[[items]]
 title = "Physical AI Hackathon"
 subtitle = "Best Creative Award"
 date = "2026"
-content = "Developed a new AI architecture that translates human or animal movement into physically executable actions across different robotic platforms. As a creative demonstration, we applied the system to traditional tie-dyeing and enabled a robotic arm to perform both clamp-resist dyeing and block-printing operations."
+content = "At the Hong Kong hackathon, I worked with the robotics team to turn textile craft gestures into a live demonstration. Using our team’s trained model for transferring human and animal movements, I presented a robotic arm performing clamp-resist dyeing and woodblock printing. The project won the Best Creative Award."
 tags = ["Physical AI", "Robotics", "Motion Transfer", "Traditional Craft", "Tie-Dyeing"]
 images = [
   "/projects/physical-ai-robot.jpg",
@@ -27,24 +33,32 @@ project_links = [
 ]
 subtitle = "Time-series infrastructure"
 content = """
-I helped design two research tools with colleagues at the University of Birmingham. [DeTime](https://github.com/systems-mechanobiology/DeTime) separates signals into components such as trends and cycles. [EchoTime](https://zipengwu.me/EchoTime/) compares series and shows which features, such as shape or rhythm, account for a match.
+I co-designed [DeTime](https://github.com/systems-mechanobiology/DeTime) and [EchoTime](https://zipengwu.me/EchoTime/) with colleagues at the University of Birmingham. I reproduced experiments and wrote code examples and visual tutorials showing how to separate trends from cycles with DeTime and identify which features make two time series similar with EchoTime.
 
 [DeTime ★ 54](https://github.com/systems-mechanobiology/DeTime/stargazers) · [EchoTime ★ 22](https://github.com/ZipengWu365/EchoTime/stargazers) · **76 GitHub stars** combined (9 Dec 2026)."""
+date = "Dec 2025–present"
 
 [[items]]
 title = "TOMC Memory"
 project_links = [{ label = "TOMC Memory", url = "https://github.com/ZipengWu365/TOMC" }]
 subtitle = "Context and task memory for AI assistants"
 content = """
-I contributed to the design of [TOMC Memory](https://github.com/ZipengWu365/TOMC). It helps an assistant resume work by selecting relevant passages from earlier conversations and recalling saved decisions, constraints and unfinished tasks.
+I tested [TOMC Memory](https://github.com/ZipengWu365/TOMC) on real tasks to see whether an AI assistant could recover earlier decisions and constraints and resume unfinished work. I also designed the visual materials and shared demonstrations of the open-source tool on social media.
 
 [TOMC Memory ★ 265](https://github.com/ZipengWu365/TOMC/stargazers) (9 Dec 2026)."""
+date = "2026"
 
 [[items]]
 title = "AIRR Gateway (AIRR-GW)"
 subtitle = "Language-Action Time-Series Tokenization for Efficient VLA Policies"
 content = "I collected trajectories from simulated robotic arm tasks for training vision–language–action models. The project studies how to represent continuous movements with fewer tokens while retaining the details needed to perform each task. UKRI awarded the team 10,000 GPU-hours on Isambard-AI, valued at approximately £45,000."
 date = "2026–present"
+
+[[items]]
+title = "Walk-Up 3D Printing at a Southampton Market"
+subtitle = "Public deployment and service design"
+date = "Oct 2025–present"
+content = "I led the public deployment of a walk-up 3D printing service with Southampton City Council and local partners at a city-centre market. Over three market days, our team served 70+ people and handled 30+ print orders. I designed the queue and collection system so visitors could order a personalised name tag, browse the market while it printed and return to collect it."
 
 [[items]]
 title = "Rice Radar"
@@ -56,26 +70,50 @@ content = "I led product design and development for Chinese people living abroad
 title = "Youth Options AI Strategy Project"
 subtitle = "Data analysis and responsible-AI strategy"
 date = "Feb-Mar 2026"
-content = "Conducted data analysis and an organisational needs assessment to explore responsible AI adoption in youth services. Identified opportunities and challenges across service delivery, engagement, and internal operations, and contributed practical recommendations for AI-enabled service innovation."
+content = "I wrote the data section of the youth charity’s AI strategy and designed a workflow linking referrals, attendance and follow-up tasks. I proposed using AI to extract details from enquiries and draft handover notes for staff to review."
 tags = ["Responsible AI", "Data Analysis", "Strategy"]
 
 [[items]]
 title = "IBM SkillsBuild Innovation Challenge"
 subtitle = "Silver Award"
 date = "Mar-Apr 2025"
-content = "Conducted a user-centred SWOT analysis of IBM SkillsBuild, evaluating its course system, user experience, and potential for student engagement. Proposed a business innovation strategy and five-year roadmap for expanding online education in AI, programming, and future digital skills."
+content = "I evaluated IBM SkillsBuild as a new learner and documented where registration and the switch to IBM Cloud interrupted practical exercises. Our team tracked completion times for 10 students and proposed a five-year plan for clearer guidance and learning paths. The project won the Silver Award."
 tags = ["User Research", "Digital Education", "Strategy"]
 
 [[items]]
 title = "Sustainable Fashion and Fairtrade Supply Chain Research"
-subtitle = "Core team member"
+subtitle = "University procurement and supplier assessment"
 date = "Feb-Mar 2025"
-content = "Conducted market research, competitor benchmarking, product analysis, and supplier evaluation for SUstainable and Fairtrade. Proposed a scientific Fairtrade clothing supply-chain rating system based on Russell Group universities in the UK. The final research report and presentation received strong recognition from the university and apparel suppliers."
+content = "I compared clothing suppliers, campus merchandise prices and university purchasing policies for SUstainable and Fairtrade. I proposed criteria for assessing prospective partners and presented our findings to universities and suppliers. We narrowed a list of 20 UK universities to 10 potential partners."
 tags = ["Sustainability", "Market Research", "Supply Chains"]
 
 [[items]]
 title = "Cultural Ecology of Embroidery and Drawnwork in Chaoshan"
 subtitle = "Project leader - Guangdong Science and Technology Innovation Strategy Special Funds (pdjh2023b0268)"
 date = "2023-2025"
-content = "Investigated how craft, folklore, environment, and social-cultural systems shape Chaoshan embroidery and drawnwork. The project combined cultural-ecology research with computer science and graphics to explore sustainable futures for traditional craft."
+content = "I led a Guangdong-funded study of how the stitches, motifs and uses of Chaoshan drawnwork reflect local customs (grant pdjh2023b0268). In related work presented at VINCI 2023, I used Julia sets to generate 16 decorative patterns based on the symmetry of the craft."
 tags = ["Project Leadership", "Digital Heritage", "Computational Design"]
+
+[[items]]
+title = "Guangzhou Embroidery in University Art Education"
+subtitle = "Project KJCX2023035"
+date = "2023–2024"
+content = "I explored how embroidery stitches and motifs could become practical design exercises for university art classes."
+
+[[items]]
+title = "Chinese and Western Embroidered Textiles, 17th–19th Centuries"
+subtitle = "Project 23JDTCA097"
+date = "2023–2025"
+content = "I compared stitches, compositions and decorative motifs in Chinese and Western textiles to study how craftspeople adapted patterns across regions."
+
+[[items]]
+title = "Qing Export Textiles and Cultural Exchange"
+subtitle = "Project 2023WHLY1025"
+date = "2023–2025"
+content = "I studied how Qing export textiles circulated through trade and how Chinese motifs were understood in different cultural settings."
+
+[[items]]
+title = "Chinese and Japanese Embroidery"
+subtitle = "Project 18YJZ760083"
+date = "2018–2022"
+content = "I compared stitches, composition, colour and materials in Chinese and Japanese embroidery and contributed to the project’s final paper."
