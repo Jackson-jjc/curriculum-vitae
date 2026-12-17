@@ -61,7 +61,7 @@
 
 **Rice Radar** · *March–April 2026*
 
-- I led product design and development for Chinese people living abroad who want to cook dishes from home. Rice Radar helps them find ingredients locally and choose recipes.
+- I designed and built Rice Radar to help Chinese students in the UK choose a restaurant. They can filter by cuisine, price, service and tipping customs, and check whether a venue suits group meals, hosting guests or taking photos.
 
 **Physical AI Hackathon** · *2026*
 

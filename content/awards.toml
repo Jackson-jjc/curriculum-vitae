@@ -17,17 +17,17 @@ content = "Eurographics awarded me a [Widening Participation Scholarship](https:
 title = "Top 30 Finalists Award"
 subtitle = "Google AI Vibe-a-thon · MeYou"
 date = "August 2026"
-content = "Recognised as one of the Top 30 finalists at the 2026 Google AI Vibe-a-thon in Shanghai. MeYou is an AI-assisted cross-border aesthetic information guide designed to clarify product terminology, extract evidence from packaging, and compare regulatory information across markets."
+content = "I designed and built MeYou, a guide to cosmetic procedures in China, Japan and South Korea. Available in four languages, it helps travellers look up local terms, check product details from packaging photos and compare regulatory requirements. MeYou was a top 30 finalist at the 2026 Google AI Vibe-a-thon in Shanghai."
 tags = ["AI Product Design", "Information Verification", "Cross-Border Aesthetics"]
 images = [
   "/awards/google-ai-vibe-a-thon-meyou-overview.png",
   "/awards/google-ai-vibe-a-thon-meyou-verification.png",
-  "/awards/google-ai-vibe-a-thon-meyou-comparison.png"
+  "/awards/google-ai-vibe-a-thon-meyou-terminology.png"
 ]
 image_alts = [
   "MeYou brand identity and cross-border aesthetic information concept",
   "MeYou package photography and evidence extraction workflow",
-  "MeYou comparison of aesthetic product information across mainland China, Hong Kong, and South Korea"
+  "MeYou breaks down a search term for a Korean cosmetic procedure into a location, a marketing claim and a procedure name"
 ]
 image_aspect = "portrait"
 
@@ -35,7 +35,7 @@ image_aspect = "portrait"
 title = "Second Prize, WaytoAGI × Enter.pro OPC Programme"
 subtitle = "Rice Radar"
 date = "2026"
-content = "Rice Radar, a cooking tool I designed for Chinese people living abroad, received second prize. [Winning projects on WaytoAGI](https://www.waytoagi.com/partnership/#:~:text=OPC%E5%88%9B%E9%80%A0%E8%90%A5)"
+content = "Rice Radar, the restaurant finder I built for Chinese students in the UK, won second prize. [Winning projects on WaytoAGI](https://www.waytoagi.com/partnership/#:~:text=OPC%E5%88%9B%E9%80%A0%E8%90%A5)"
 
 [[items]]
 title = "Best Creative Award"

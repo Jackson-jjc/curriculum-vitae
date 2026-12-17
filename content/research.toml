@@ -62,9 +62,9 @@ content = "I led the public deployment of a walk-up 3D printing service with Sou
 
 [[items]]
 title = "Rice Radar"
-subtitle = "Cooking away from home"
+subtitle = "Restaurant discovery for Chinese students in the UK"
 date = "March–April 2026"
-content = "I led product design and development for Chinese people living abroad who want to cook dishes from home. Rice Radar helps them find ingredients locally and choose recipes."
+content = "I designed and built Rice Radar to help Chinese students in the UK choose a restaurant. They can filter by cuisine, price, service and tipping customs, and check whether a venue suits group meals, hosting guests or taking photos."
 
 [[items]]
 title = "Youth Options AI Strategy Project"
