@@ -43,6 +43,10 @@
 
 ## 研究经历
 
+**TimeInfra** · *2026 年至今*
+
+- 我在 [TimeInfra](https://github.com/ZipengWu365/TimeInfra) 中重点关注用户体验与页面易用性，重新设计了五个应用领域的 UI 与浏览流程，让研究者能更快找到对应的数据集、基准和工具；同时把多个关联项目串联成一致的使用体验，并参与补充和完善测试。
+
 **DeTime 与 EchoTime** · *2025 年 12 月至今*
 
 - 我与伯明翰大学的同事共同设计了 [DeTime](https://github.com/systems-mechanobiology/DeTime) 和 [EchoTime](https://zipengwu.me/EchoTime/)。我复现实验，编写代码示例和可视化教程，演示怎样用 DeTime 分离趋势和周期，以及怎样用 EchoTime 找出两段时间序列相似的原因。
