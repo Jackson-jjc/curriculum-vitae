@@ -43,6 +43,10 @@
 
 ## Research Experience
 
+**TimeInfra** · *2026–present*
+
+- I focus on user experience and making [TimeInfra](https://github.com/ZipengWu365/TimeInfra) easy to navigate. I redesigned the UI and browsing flow across five application domains so researchers can quickly find the right datasets, benchmarks, and tools; connected related projects into a consistent experience; and helped strengthen tests.
+
 **DeTime and EchoTime** · *Dec 2025–present*
 
 - I co-designed [DeTime](https://github.com/systems-mechanobiology/DeTime) and [EchoTime](https://zipengwu.me/EchoTime/) with colleagues at the University of Birmingham. I reproduced experiments and wrote code examples and visual tutorials showing how to separate trends from cycles with DeTime and identify which features make two time series similar with EchoTime.
