@@ -26,6 +26,15 @@ image_alts = [
 ]
 
 [[items]]
+title = "TimeInfra"
+project_links = [
+  { label = "TimeInfra", url = "https://github.com/ZipengWu365/TimeInfra" }
+]
+subtitle = "Open infrastructure for time-series research"
+date = "2026–present"
+content = "I focus on user experience and making [TimeInfra](https://github.com/ZipengWu365/TimeInfra) easy to navigate. I redesigned the UI and browsing flow across five application domains so researchers can quickly find the right datasets, benchmarks, and tools; connected related projects into a consistent experience; and helped strengthen tests."
+
+[[items]]
 title = "DeTime and EchoTime"
 project_links = [
   { label = "DeTime", url = "https://github.com/systems-mechanobiology/DeTime" },
