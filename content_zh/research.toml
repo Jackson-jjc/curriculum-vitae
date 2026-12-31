@@ -26,6 +26,15 @@ image_alts = [
 ]
 
 [[items]]
+title = "TimeInfra"
+project_links = [
+  { label = "TimeInfra", url = "https://github.com/ZipengWu365/TimeInfra" }
+]
+subtitle = "时间序列研究开放基础设施"
+date = "2026 年至今"
+content = "我在 [TimeInfra](https://github.com/ZipengWu365/TimeInfra) 中重点关注用户体验与页面易用性，重新设计了五个应用领域的 UI 与浏览流程，让研究者能更快找到对应的数据集、基准和工具；同时把多个关联项目串联成一致的使用体验，并参与补充和完善测试。"
+
+[[items]]
 title = "DeTime 与 EchoTime"
 subtitle = "时间序列基础设施"
 content = """
